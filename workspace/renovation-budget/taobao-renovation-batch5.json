@@ -1,0 +1,880 @@
+{
+  "metadata": {
+    "created_at": "2026-11-17",
+    "timezone": "Asia/Shanghai",
+    "scope": "只读淘宝已买到的宝贝；关键词开关/插座/温控/小夜灯/网口/水龙头/角阀/铰链/电线/防霉胶，全部可见历史，无统一日期下限；先核对batch4指定的两个窗帘退款行及补差/服务，再有界读取新候选。",
+    "date_filter": "未设置；按淘宝订单搜索默认全部历史，优先记录2026订单。",
+    "base_all_order_list_pages_seen": 64,
+    "max_complete_new_related_orders": 12,
+    "complete_detail_records_count": 9,
+    "deduplication": "按order_id对照matching-reference及前批Taobao JSON；已记订单与照明订单不重复计。",
+    "accounting_policy": "已付款且未见退款成功的订单按实付/净额记作已付预算，即便在途/已发货/未确认收货；物流/签收状态单列。只扣成功退款返原支付渠道金额，优惠/权益返还另列；用途不明标待确认。",
+    "read_only": "未确认收货、购买、提交退款、联系卖家或修改账户/Obsidian。",
+    "current_policy_update": "所有已付款且未成功退款的在途/已发货/未确认收货订单均按正常实付预算计入，物流状态单独记录；无需等待签收。"
+  },
+  "batch4_curtain_refund_followup": {
+    "order_id": "5120876377812026819",
+    "order_date": "2026-06-18",
+    "source_order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819",
+    "refund_rows": [
+      {
+        "refund_suborder_id": null,
+        "item": "HD-4187哑光奶白加密隐孔C型铝百叶帘，数量3",
+        "status": "退款成功（订单详情逐商品行显示）",
+        "payment_channel_return_yuan": 413.57,
+        "noncash_benefit_return_yuan": 74.69
+      },
+      {
+        "refund_suborder_id": null,
+        "item": "蓝牙Mesh电机+遥控器，数量1",
+        "status": "退款成功（订单详情逐商品行显示）",
+        "payment_channel_return_yuan": 349.42,
+        "noncash_benefit_return_yuan": 63.11
+      }
+    ],
+    "successful_cash_refund_total_yuan": 762.99,
+    "successful_benefit_return_total_yuan": 137.8,
+    "original_paid_yuan": 762.99,
+    "net_paid_after_cash_refund_yuan": 0,
+    "refund_id_and_timestamp": "订单详情未显示退款编号/时间；本轮退款管理列表近三个月4页未找到对应order_id；子单编号保持null。",
+    "source_note": "订单详情列出两行退款成功及支付宝/优惠分拆，两个支付宝返款合计正好冲销原实付762.99。优惠返还单独列示，不并入现金返款。"
+  },
+  "batch4_walsunny_order_followups": [
+    {
+      "order_id": "5127818004207017637",
+      "order_date": "2026-10-22",
+      "paid_yuan": 128.0,
+      "item": "walsunny定制百叶窗帘/蜂巢帘补差专拍，1元×128",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127818004207017637",
+      "visible_details": "交易成功；无需收货地址/物流；详情未显示关联订单或补差对象。",
+      "relation_review": "同店有10/20窗帘实物订单，但详情无订单关联号，不能认定为该单的追加成本。",
+      "budget_status": "待用户确认用途；暂不分配窗帘预算。"
+    },
+    {
+      "order_id": "5127355479032163212",
+      "order_date": "2026-10-16",
+      "paid_yuan": 95.0,
+      "item": "科创智能电动窗帘定制专家“懒人包”服务×1，实付100-88VIP 5",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127355479032163212",
+      "visible_details": "交易成功；无需物流；详情未显示服务内容、备注或关联订单。",
+      "relation_review": "无法确定服务覆盖范围，也无法判断是否包含于已记轨道订单。",
+      "budget_status": "待用户确认服务内容；暂不并入窗帘商品/轨道预算。"
+    }
+  ],
+  "keyword_coverage": [
+    {
+      "keyword": "开关",
+      "visible_hit_orders": 11,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 11,
+      "notes": "包括多个照明订单（已在灯具批次）、角阀标题中的“开关”和已退款衣橱电源；排除重复记账。"
+    },
+    {
+      "keyword": "插座",
+      "visible_hit_orders": 11,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 8,
+      "notes": "包含墙壁插座已记项、转角插座退款、插线板/补差订单；固定装修项与普通插线板区分。"
+    },
+    {
+      "keyword": "温控",
+      "visible_hit_orders": 4,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 2,
+      "relevant_new_ids": [
+        "5127389031314072011",
+        "5127910885005017637"
+      ]
+    },
+    {
+      "keyword": "小夜灯",
+      "visible_hit_orders": 0,
+      "pages_seen": 0,
+      "notes": "无命中。"
+    },
+    {
+      "keyword": "网口",
+      "visible_hit_orders": 0,
+      "pages_seen": 0,
+      "notes": "无命中。"
+    },
+    {
+      "keyword": "水龙头",
+      "visible_hit_orders": 5,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 5,
+      "notes": "含龙头清洁剂等宽泛命中、已在matching-reference中的厨房水槽/龙头；另见洗衣机龙头/分水阀候选5127744132737309604。"
+    },
+    {
+      "keyword": "角阀",
+      "visible_hit_orders": 5,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 5,
+      "relevant_new_ids": [
+        "5127785028351026819",
+        "5127744132737309604",
+        "5127744132737017637"
+      ],
+      "notes": "5127690817576017637内63.54元既有已记冷热角阀不重复，另有26.11元洗衣机三通阀。"
+    },
+    {
+      "keyword": "铰链",
+      "visible_hit_orders": 1,
+      "pages_seen": 1,
+      "matched_existing_ids": [
+        "5127769873235017637"
+      ],
+      "notes": "与matching-reference已记20.90元2个装相符，不重计；本轮未重复深读。"
+    },
+    {
+      "keyword": "电线",
+      "visible_hit_orders": 11,
+      "pages_seen": 1,
+      "2026_hits_on_visible_page": 8,
+      "notes": "96元10m三芯线及灯带延长线已在既有记录；新增WAGO接线端子单列；一笔25.03元混合线材/电池订单详情页出错待核。"
+    },
+    {
+      "keyword": "防霉胶",
+      "visible_hit_orders": 1,
+      "pages_seen": 1,
+      "matched_existing_ids": [
+        "5127628104111017637"
+      ],
+      "notes": "与matching-reference瓦克DAPlus两支182元相符，不重计；本轮不重复深读。"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "5127389031314072011",
+      "order_date": "2026-10-31",
+      "seller": "智能猫",
+      "items": [
+        {
+          "name": "新风小超人MESH2.0控制器",
+          "spec": "MESH2.0新风，黑白混发",
+          "quantity": 1,
+          "display_paid_line_yuan": 304.92,
+          "refund_status": "未见退款成功记录"
+        },
+        {
+          "name": "MESH2.0三合一温控旋钮",
+          "spec": "AG玻璃白，中央空调/地暖/新风",
+          "quantity": 3,
+          "display_paid_line_yuan": 231.55,
+          "refund_status": "未见退款成功记录"
+        }
+      ],
+      "paid_total_yuan": 999.56,
+      "gross_item_total_yuan": 1673.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 2.39,
+        "官方立减": 564.0,
+        "红包消费券": 107.05
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 999.56,
+      "transaction_status": "交易成功",
+      "logistics_status": "已签收，快件放家门口；顺丰",
+      "retention_status": "已签收，尚未确认收货；按新标准实付可计入预算",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127389031314072011",
+      "refund_status": "订单详情未显示退款成功",
+      "budget_category_match": "3个MESH2.0温控与剩余待购×3相符；另有新风控制器单列，类别/预算归属需确认。",
+      "allocation_note": "商品行显示价合计999.57，与整单实付999.56差0.01；以订单实付为唯一整单金额，禁止重复相加。"
+    },
+    {
+      "order_id": "5127910885005017637",
+      "order_date": "2026-11-04",
+      "seller": "智能猫",
+      "items": [
+        {
+          "name": "MESH2.0三合一温控旋钮",
+          "spec": "五内机对码VRF",
+          "quantity": 1,
+          "display_paid_line_yuan": 658.01
+        }
+      ],
+      "paid_total_yuan": 658.01,
+      "gross_item_total_yuan": 1099.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 10.99,
+        "官方立减": 370.0,
+        "红包消费券": 60.0
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 658.01,
+      "transaction_status": "交易成功",
+      "logistics_status": "已签收；顺丰运单资料显示可查看收件图片",
+      "retention_status": "已签收，尚未确认收货；按新标准实付可计入预算",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127910885005017637",
+      "refund_status": "订单详情未显示退款成功",
+      "budget_category_match": "温控关键词新单；VRF规格与剩余待购三合一温控是否同一预算用途不能确定，单列。"
+    },
+    {
+      "order_id": "5127744132737309604",
+      "order_date": "2026-10-06",
+      "seller": "潜水艇官方旗舰店",
+      "items": [
+        {
+          "name": "潜水艇一进三出角阀/三出水龙头套装",
+          "spec": "D1铜手轮，镀铬一进三出",
+          "quantity": 1,
+          "display_paid_line_yuan": 197.65
+        },
+        {
+          "name": "潜水艇净水器快接头",
+          "spec": "2分净水管快接",
+          "quantity": 1,
+          "display_paid_line_yuan": 10.0
+        }
+      ],
+      "paid_total_yuan": 207.65,
+      "gross_item_total_yuan": 257.06,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 49.41
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 207.65,
+      "transaction_status": "交易成功",
+      "logistics_status": "已签收并在菜鸟驿站取件；韵达，订单显示共2件",
+      "retention_status": "已签收，按新标准实付计入预算",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737309604",
+      "refund_status": "订单详情未显示退款成功",
+      "budget_category_match": "水龙头/角阀候选；使用位置未知，未与其他角阀预算项合并。"
+    },
+    {
+      "order_id": "5127785028351026819",
+      "order_date": "2026-10-14",
+      "seller": "百战旗舰店",
+      "items": [
+        {
+          "name": "百战阀门全通径大流量球芯角阀",
+          "spec": "大流量必选款，冷水蓝柄",
+          "quantity": 2,
+          "display_unit_yuan": 53.84,
+          "display_line_total_yuan": 107.67
+        }
+      ],
+      "paid_total_yuan": 107.67,
+      "gross_item_total_yuan": 111.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 3.33
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 107.67,
+      "transaction_status": "交易成功",
+      "logistics_status": "已签收并在菜鸟驿站取件；中通",
+      "retention_status": "已签收，按新标准实付计入预算",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127785028351026819",
+      "refund_status": "订单详情未显示退款成功",
+      "budget_category_match": "两只冷水角阀新单，具体安装位置未显示。"
+    },
+    {
+      "order_id": "5127690817576017637",
+      "order_date": "2026-08-18",
+      "seller": "百战旗舰店",
+      "items": [
+        {
+          "name": "百战阀门角阀",
+          "spec": "热销款，一冷一热",
+          "quantity": 1,
+          "display_line_total_yuan": 63.54,
+          "recording_status": "matching-reference已记为台盆冷热水角阀，不重复计"
+        },
+        {
+          "name": "洗衣机三通分水阀",
+          "spec": "黄铜4分活接，一进二出，蓝手柄",
+          "quantity": 1,
+          "display_line_total_yuan": 26.11,
+          "recording_status": "可能为未记洗衣机/角阀附件；单列核对"
+        }
+      ],
+      "paid_total_yuan": 89.65,
+      "gross_item_total_yuan": 97.56,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "首单礼金": 5.0,
+        "淘金币抵扣": 2.91
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 89.65,
+      "transaction_status": "交易成功",
+      "logistics_status": "已签收并在驿站取件；中通",
+      "retention_status": "已签收，按新标准实付计入预算；其中63.54元为既有已记项",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127690817576017637",
+      "refund_status": "订单详情未显示退款成功",
+      "budget_match": "63.54元行与matching-reference已记台盆冷热角阀匹配；26.11元洗衣机三通阀未见独立既有匹配，用途需用户确认。"
+    },
+    {
+      "order_id": "5127744132737017637",
+      "order_date": "2026-10-06",
+      "seller": "百战旗舰店",
+      "items": [
+        {
+          "name": "黄铜直角活接弯头内外丝4分/6分",
+          "spec": "4分双内活弯头，铜电镀",
+          "qty": 1,
+          "display_paid_line_yuan": 17.46,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 17.46,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "PPR水管配件",
+          "spec": "32PPR转6分铜外丝，绿色PPR管",
+          "qty": 2,
+          "display_paid_line_yuan": 80.31,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 80.31,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "黄铜双外丝直接",
+          "spec": "6分外丝直接，电镀",
+          "qty": 2,
+          "display_paid_line_yuan": 15.0,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 15.0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "4分304不锈钢波纹管",
+          "spec": "30cm",
+          "qty": 2,
+          "display_paid_line_yuan": 20.79,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 20.79,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "4分304不锈钢波纹管",
+          "spec": "10cm",
+          "qty": 2,
+          "display_paid_line_yuan": 15.99,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 15.99,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "4分304不锈钢波纹管",
+          "spec": "20cm",
+          "qty": 2,
+          "display_paid_line_yuan": 18.4,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 18.4,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "10cm",
+          "qty": 2,
+          "display_paid_line_yuan": 23.87,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 23.87,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "20cm",
+          "qty": 2,
+          "display_paid_line_yuan": 27.8,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 27.8,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "30cm",
+          "qty": 4,
+          "display_paid_line_yuan": 62.93,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 62.93,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "40cm",
+          "qty": 2,
+          "display_paid_line_yuan": 35.69,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 35.69,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "50cm",
+          "qty": 2,
+          "display_paid_line_yuan": 19.83,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "1.1m",
+          "qty": 2,
+          "display_paid_line_yuan": 63.63,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 63.63,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "6分不锈钢波纹管",
+          "spec": "1m",
+          "qty": 2,
+          "display_paid_line_yuan": 59.67,
+          "refund_status": "退款成功",
+          "refund_to_payment_yuan": 59.67,
+          "benefit_return_yuan": 0.01
+        },
+        {
+          "name": "4分内外丝活接球阀",
+          "spec": "4分黄柄内外丝，电镀",
+          "qty": 1,
+          "display_paid_line_yuan": 25.5,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "百战阀门黄铜大流量角阀",
+          "spec": "套装2只装，1蓝1红",
+          "qty": 1,
+          "display_paid_line_yuan": 106.2,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "百战阀门黄铜大流量角阀",
+          "spec": "6分冷水球阀",
+          "qty": 1,
+          "display_paid_line_yuan": 79.23,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "百战阀门黄铜大流量角阀",
+          "spec": "6分热水球阀",
+          "qty": 1,
+          "display_paid_line_yuan": 79.23,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "百战阀门全通径大流量球芯角阀",
+          "spec": "4分热水红柄",
+          "qty": 1,
+          "display_paid_line_yuan": 53.83,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        },
+        {
+          "name": "百战阀门全通径大流量球芯角阀",
+          "spec": "4分冷水蓝柄",
+          "qty": 1,
+          "display_paid_line_yuan": 53.84,
+          "refund_status": "未见退款成功记录",
+          "refund_to_payment_yuan": 0,
+          "benefit_return_yuan": 0
+        }
+      ],
+      "paid_total_yuan": 894.58,
+      "gross_item_total_yuan": 922.3,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 27.57,
+        "红包": 0.15
+      },
+      "successful_refund_to_payment_yuan": 441.54,
+      "successful_refund_benefits_yuan": 0.07,
+      "net_paid_yuan": 453.04,
+      "transaction_status": "交易成功；商品行显示12笔退款成功，其余7行未见成功退款",
+      "logistics_status": "已签收并在菜鸟驿站取件；中通；包裹显示共19件",
+      "retention_status": "订单已签收；已退款行物品是否留存不推断；其余未退款行按新标准可计已付",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637",
+      "refund_evidence_level": "订单详情逐商品退款摘要；每行显示支付宝返款及部分优惠返还，未取得独立退款编号/详情URL",
+      "refund_suborders": [
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 17.46,
+          "benefit_return_yuan": 0,
+          "item": "黄铜直角活接弯头内外丝4分/6分",
+          "spec": "4分双内活弯头，铜电镀",
+          "quantity": 1,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 80.31,
+          "benefit_return_yuan": 0.01,
+          "item": "PPR水管配件",
+          "spec": "32PPR转6分铜外丝，绿色PPR管",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 15.0,
+          "benefit_return_yuan": 0,
+          "item": "黄铜双外丝直接",
+          "spec": "6分外丝直接，电镀",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 20.79,
+          "benefit_return_yuan": 0.01,
+          "item": "4分304不锈钢波纹管",
+          "spec": "30cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 15.99,
+          "benefit_return_yuan": 0,
+          "item": "4分304不锈钢波纹管",
+          "spec": "10cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 18.4,
+          "benefit_return_yuan": 0,
+          "item": "4分304不锈钢波纹管",
+          "spec": "20cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 23.87,
+          "benefit_return_yuan": 0,
+          "item": "6分不锈钢波纹管",
+          "spec": "10cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 27.8,
+          "benefit_return_yuan": 0.01,
+          "item": "6分不锈钢波纹管",
+          "spec": "20cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 62.93,
+          "benefit_return_yuan": 0.01,
+          "item": "6分不锈钢波纹管",
+          "spec": "30cm",
+          "quantity": 4,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 35.69,
+          "benefit_return_yuan": 0.01,
+          "item": "6分不锈钢波纹管",
+          "spec": "40cm",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 63.63,
+          "benefit_return_yuan": 0.01,
+          "item": "6分不锈钢波纹管",
+          "spec": "1.1m",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        },
+        {
+          "refund_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 59.67,
+          "benefit_return_yuan": 0.01,
+          "item": "6分不锈钢波纹管",
+          "spec": "1m",
+          "quantity": 2,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127744132737017637"
+        }
+      ],
+      "budget_category_match": "水管连接件、角阀和波纹管；逐行记录以避免把整单重复计入多个科目。"
+    },
+    {
+      "order_id": "5126459112940036001",
+      "order_date": "2026-07-28",
+      "seller": "wago电工旗舰店",
+      "items": [
+        {
+          "name": "WAGO万可接线端子221",
+          "spec": "10只装221-415，一分四",
+          "quantity": 1,
+          "display_paid_line_yuan": 72.2
+        }
+      ],
+      "paid_total_yuan": 72.2,
+      "gross_item_total_yuan": 106.5,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 21.3,
+        "官方立减": 13.0
+      },
+      "refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 72.2,
+      "transaction_status": "交易成功",
+      "logistics_status": "订单详情未见明确签收文字",
+      "retention_status": "未见签收；按新标准已付款可计预算，物流状态单列",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5126459112940036001",
+      "refund_status": "订单详情未显示退款成功",
+      "purpose": "电线接线辅料；具体使用位置未显示。"
+    },
+    {
+      "order_id": "5127814549014036001",
+      "order_date": "2026-10-08",
+      "seller": "正品直销插座企业店",
+      "items": [
+        {
+          "name": "公牛弹簧线排插",
+          "spec": "2插位、总开关、黑色、拉伸1.5m",
+          "quantity": 1,
+          "paid_line_refund_yuan": 64.34,
+          "cash_refund_yuan": 64.34,
+          "benefit_return_yuan": 7.26,
+          "refund_status": "极速退款成功"
+        },
+        {
+          "name": "公牛弹簧线排插",
+          "spec": "3插位、总开关、黑色、拉伸1.5m",
+          "quantity": 2,
+          "paid_line_refund_yuan": 157.34,
+          "cash_refund_yuan": 157.34,
+          "benefit_return_yuan": 17.74,
+          "refund_status": "极速退款成功"
+        }
+      ],
+      "paid_total_yuan": 221.68,
+      "gross_item_total_yuan": 321.53,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 12.85,
+        "官方立减": 56.0,
+        "红包消费券": 25.0,
+        "店铺优惠": 6.0
+      },
+      "successful_refund_to_payment_yuan": 221.68,
+      "successful_refund_benefits_yuan": 25.0,
+      "net_paid_yuan": 0,
+      "transaction_status": "交易关闭",
+      "logistics_status": "包裹曾显示已签收；订单退款后是否仍持有不推断",
+      "retention_status": "全额原渠道退款，净付款0，不计实际成交",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127814549014036001",
+      "refund_evidence_level": "订单详情逐商品退款摘要；未打开独立退款子单详情页",
+      "related_order_id": "5127492710012017637",
+      "purpose": "插线板而非明确墙壁插座装修安装；作为查询命中记录，不计装修固定电工件。"
+    },
+    {
+      "order_id": "5127492710012017637",
+      "order_date": "2026-10-08",
+      "seller": "正品直销插座企业店",
+      "items": [
+        {
+          "name": "补差价专用",
+          "spec": "单价0.01元",
+          "quantity": 1800,
+          "display_line_total_yuan": 18.0
+        }
+      ],
+      "paid_total_yuan": 18.0,
+      "shipping_yuan": 0,
+      "refund_to_payment_yuan": null,
+      "other_refund_benefits_yuan": null,
+      "net_paid_yuan": null,
+      "transaction_status": "交易成功",
+      "logistics_status": "不需要收货地址；无实物物流",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127492710012017637",
+      "related_order_id": "5127814549014036001",
+      "refund_status": "详情未显示该笔是否退款",
+      "reconciliation_status": "待用户确认，不计入预算净额",
+      "note": "详情显示关联1个订单：5127814549014036001（已全额退款的插线板单）；未说明18元补差用途或独立退款。按要求不循环查询。"
+    }
+  ],
+  "known_matches_excluded_from_new_spend": [
+    {
+      "order_id": "5127631632217017637",
+      "item": "RVV3芯2.5平方10m电线",
+      "paid_yuan": 96.0,
+      "status": "matching-reference已记；不重复计",
+      "source_hint": "2026-08-14"
+    },
+    {
+      "order_id": "5127628104111017637",
+      "item": "瓦克DAPlus防霉胶2支装",
+      "paid_yuan": 182.0,
+      "status": "matching-reference已记；不重复计",
+      "source_hint": "2026-08-11"
+    },
+    {
+      "order_id": "5127769873235017637",
+      "item": "304不锈钢液压铰链2个装",
+      "paid_yuan": 20.9,
+      "status": "matching-reference已记；不重复计",
+      "source_hint": "2026-09-20"
+    },
+    {
+      "order_id": "5127691141309072011",
+      "item": "扫地机4分加长角阀",
+      "paid_yuan": 46.87,
+      "status": "matching-reference已记于扫地机辅料；不与其他角阀合并",
+      "source_hint": "2026-08-16"
+    },
+    {
+      "order_id": "5127690817576017637",
+      "item": "一冷一热冷热角阀行",
+      "paid_line_yuan": 63.54,
+      "status": "matching-reference已记于生活阳台；只把同单26.11元T型分水阀单列核对",
+      "source_hint": "2026-08-18"
+    },
+    {
+      "order_id": "5127368402221017637",
+      "item": "LED灯带延长线10m",
+      "paid_yuan": 33.0,
+      "status": "已在照明reconciled文件；不重复计",
+      "source_file": "/workspace/renovation-budget/taobao-lighting-reconciled.json"
+    },
+    {
+      "order_id": "5127360194337026819",
+      "item": "领普E3Pro三开零火开关9个",
+      "paid_yuan": 566.82,
+      "status": "matching-reference开关已购汇总组件；不重复计"
+    },
+    {
+      "order_id": "5122808678928026819",
+      "item": "领普E3Pro三键零火开关1个",
+      "paid_yuan": 57.8,
+      "status": "应属matching-reference已购开关汇总；不重复计，未重深读"
+    },
+    {
+      "order_id": "5120231511193144848",
+      "item": "领普E3Pro正五孔插座11个",
+      "paid_yuan": 174.5,
+      "status": "matching-reference已购开关插座汇总；不重复计"
+    },
+    {
+      "order_id": "5126501234982026819",
+      "item": "浴室柜转角插座3个",
+      "paid_yuan": 113.27,
+      "refund_status": "退款成功，matching-reference已标退款并从预算剔除；不计成交"
+    }
+  ],
+  "related_but_not_counted_yet": [
+    {
+      "order_id": "5127492710012017637",
+      "note": "与已全额退款插线板单5127814549014036001关联，18元补差的具体商品/退款状态不明，待用户确认。"
+    }
+  ],
+  "unverified_candidates": [
+    {
+      "order_id": "5126238756863017637",
+      "date": "2026-07-27",
+      "list_visible_items": [
+        {
+          "name": "纯铜软护套线",
+          "spec": "ZR-RVV3*2.5²",
+          "qty": 1,
+          "display_unit_yuan": 3.6
+        },
+        {
+          "name": "南孚5号电池",
+          "qty": 1,
+          "display_unit_yuan": 2.25
+        },
+        {
+          "name": "纯铜软护套线",
+          "spec": "ZR-RVV2*2.5²",
+          "qty": 1,
+          "display_unit_yuan": 2.93
+        },
+        {
+          "name": "南孚7号电池",
+          "qty": 1,
+          "display_unit_yuan": 2.25
+        }
+      ],
+      "order_paid_yuan": 25.03,
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5126238756863017637",
+      "block": "淘宝订单详情两次加载失败：页面显示“Oops！页面出错了，请刷新后重试”；仅保留订单列表证据。商品行显示额与整单实付不一致，无法准确拆分电线净额；不纳入完整记录。"
+    }
+  ],
+  "verification_counts": {
+    "keyword_count": 10,
+    "unique_complete_order_detail_records": 9,
+    "order_records_with_item_level_refund_summary": 2,
+    "fully_refunded_orders_not_counted": 1,
+    "known_match_orders_excluded": 10,
+    "in_transit_budgetable_order_ids": [],
+    "orders_with_uncertain_use_or_linkage": 4,
+    "in_transit_budgetable_prior_order_ids": [
+      "5127873192055209221"
+    ]
+  },
+  "remaining_gaps": [
+    {
+      "order_id": "5120876377812026819",
+      "gap": "厨房百叶两个商品行均在订单详情明确显示退款成功，现金返款413.57+349.42=762.99、优惠返还74.69+63.11=137.80；独立退款子单编号/详情URL未在订单详情显示，refund_id保持null。退款管理近三个月列表4页未见对应ID。"
+    },
+    {
+      "order_id": "5127818004207017637",
+      "gap": "128元Walsunny补差详情无关联订单或备注；与同店10/20商品订单的关系不能确认，待用户确认。"
+    },
+    {
+      "order_id": "5127355479032163212",
+      "gap": "95元窗帘服务订单未显示具体服务项目或关联订单，待用户确认。"
+    },
+    {
+      "order_id": "5127492710012017637",
+      "gap": "18元通用补差关联到已退款插线板订单，补差用途及自身退款状态未知，待用户确认。"
+    },
+    {
+      "order_id": "5126238756863017637",
+      "gap": "订单详情连续两次页面出错；订单列表行价与整单实付不一致，未拆分出电线实际净额。"
+    }
+  ],
+  "prior_batch_policy_update": {
+    "order_id": "5127873192055209221",
+    "paid_total_yuan": 1411.9,
+    "refund_success_visible": false,
+    "budget_countable_under_current_rule": true,
+    "logistics_status": "运输中；未见签收",
+    "note": "batch4曾把未签收表述为不作为已留存商品；此处区分实物留存与预算计付，当前规则下实付1411.90元可正常计入已付预算。batch4文件已追加本规则说明。"
+  }
+}

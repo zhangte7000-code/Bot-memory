@@ -1,0 +1,1467 @@
+{
+  "created_at": "2026-11-17",
+  "timezone": "Asia/Shanghai",
+  "draft_status": "部分核对，不是全书最终账",
+  "do_not_write_mac": true,
+  "purpose": "供浏览器在淘宝完整订单扫描中识别装修相关订单：按品牌/型号/金额/数量/日期窗口匹配；已记防重，待购找漏，退款排除或核销。",
+  "source_notes": {
+    "wave12_snapshot_dir": "/workspace/renovation-budget/snapshots/",
+    "id_mapping": "按各资产文件 JSON output.note.id 入库，与给定文件顺序一致，无错位",
+    "wave12_bodies_complete": true,
+    "also_uses": [
+      "既有灯具/茶台/开关/家具快照",
+      "taobao-priority-orders.json",
+      "taobao-lighting-orders-batch2.json"
+    ]
+  },
+  "scan_rules": [
+    "不要只按某一起始日过滤；用已记订单号、品牌型号、实付金额去匹配，并向前交叉未入账订单",
+    "同类家装按规格用途归类，不必每笔问用户",
+    "同单多商品按行拆分，禁止用整单金额再加一次",
+    "全额退款不计成交，但要在扫描中识别以免误记为新购",
+    "已到货未确认收货可计并标注",
+    "部分退款/退款中/净额未核实只单列，不入正式账",
+    "线下合同款不必在淘宝找齐证据",
+    "本字典与 proposed/ 金额均为部分核对，待灯具第三批及其他扫描后再修订"
+  ],
+  "amount_audit": {
+    "vs_budget_master_2026-09-29": {
+      "主材": {
+        "note": "05-主材/00-主材总表",
+        "budget": 121428.8,
+        "paid": 98628.8,
+        "unpaid": 22800.0,
+        "line_sum_ok": true,
+        "matches_master": true
+      },
+      "装饰用品": {
+        "note": "10-装饰用品/00-装饰用品总表",
+        "budget": 8626.5,
+        "paid": 3087.08,
+        "unpaid": 5539.42,
+        "line_sum_ok": true,
+        "matches_master": true
+      },
+      "全屋定制": {
+        "note": "07-全屋定制/00-全屋定制总表",
+        "budget": 82338.0,
+        "paid": 82338.0,
+        "unpaid": 0.0,
+        "line_sum_ok": true,
+        "matches_master": true
+      },
+      "家电": {
+        "note": "09-大小家电/00-家电总表",
+        "budget": 61695.75,
+        "paid": 61695.75,
+        "unpaid": 0.0,
+        "line_sum_ok": true,
+        "matches_master": true
+      }
+    },
+    "child_rolls": [
+      {
+        "id": "总管/装修/05-主材/03-石材.md",
+        "budget": 21300.0,
+        "paid": 3000.0,
+        "unpaid": 18300.0,
+        "ok": true
+      },
+      {
+        "id": "总管/装修/05-主材/04-踢脚线.md",
+        "budget": 2500.0,
+        "paid": 0.0,
+        "unpaid": 2500.0,
+        "ok": true
+      },
+      {
+        "id": "总管/装修/05-主材/08-卫浴.md",
+        "budget": 9566.2,
+        "paid": 7566.2,
+        "unpaid": 2000.0,
+        "detail_sum_ok": true
+      },
+      {
+        "id": "总管/装修/05-主材/09-厨房五金.md",
+        "budget": 5599.15,
+        "paid": 5599.15,
+        "unpaid": 0.0,
+        "detail_sum_ok": true
+      },
+      {
+        "id": "总管/装修/05-主材/10-生活阳台.md",
+        "budget": 2384.44,
+        "paid": 2384.44,
+        "unpaid": 0.0,
+        "detail_sum_ok": true,
+        "parts": "柜2300+角阀63.54+铰链20.90"
+      },
+      {
+        "id": "总管/装修/05-主材/06-室内门.md",
+        "budget": 10328.0,
+        "paid": 10328.0,
+        "unpaid": 0.0,
+        "detail_sum_ok": true,
+        "parts": "独白三门分摊5693+主卫1300+次卫1535+阳台1800=10328"
+      },
+      {
+        "id": "总管/装修/10-装饰用品/02-窗帘.md",
+        "budget": 5000.0,
+        "paid": 2460.58,
+        "unpaid": 2539.42,
+        "detail_sum_ok": true,
+        "parts": "970.25+727.34+762.99"
+      },
+      {
+        "id": "总管/装修/09-大小家电/01-洗烘套装.md",
+        "budget": 12026.11,
+        "paid": 12026.11,
+        "ok": true,
+        "parts": "套装12000+三通26.11"
+      }
+    ],
+    "contradictions_stale_text_not_amount": [
+      {
+        "where": "主材总表·生活阳台",
+        "issue": "总表写「待安装」，分项状态已完成且柜体写已于2026-08安装；仅铰链在2026-09-21仍运输中。金额2,384.44一致。"
+      },
+      {
+        "where": "生活阳台分项表·生活阳台柜",
+        "issue": "行状态仍写「待安装」，与同页「已安装（2026-08）」矛盾，属文案过期。"
+      },
+      {
+        "where": "主材总表·浴室柜&淋浴房",
+        "issue": "总表写「淋浴房待安装」，购买清单写「淋浴房隔断已安装（2026-09）并付清」。金额14,331.01本轮无分项正文复核安装状态。"
+      },
+      {
+        "where": "石材·厨房台面岩板细则备注",
+        "issue": "备注仍写「后续衔接测量、生产与安装」，状态已写2026-09生产安装完成。金额21,300/3,000/18,300一致。"
+      },
+      {
+        "where": "全屋定制总表",
+        "issue": "正文写已安装完成（2026-09），frontmatter与细则合计备注仍为「已付款，待安装」。金额82,338已付清一致。裤架340已退，勿再计入。"
+      },
+      {
+        "where": "室内门/厨房五金 frontmatter tags",
+        "issue": "仍带「待购」，但款项已付清，属标签过期。"
+      }
+    ]
+  },
+  "do_not_expect_on_taobao": [
+    {
+      "item": "设计费",
+      "recorded": 18600,
+      "reason": "线下设计合同"
+    },
+    {
+      "item": "基装半包尾款/贴膜/开气费",
+      "unpaid": 7560,
+      "reason": "线下施工"
+    },
+    {
+      "item": "暖通尾款",
+      "unpaid": 1656,
+      "reason": "线下验收结算"
+    },
+    {
+      "item": "瓷砖",
+      "brand": "豪联",
+      "recorded": 17778,
+      "reason": "商家口径偏线下，无订单号前不强制淘宝"
+    },
+    {
+      "item": "美缝",
+      "recorded": 6000,
+      "reason": "无电商商家信息"
+    },
+    {
+      "item": "封窗",
+      "brand": "极景",
+      "recorded": 28000,
+      "reason": "安装商家，无电商证据前不查"
+    },
+    {
+      "item": "石材综合包定金与尾款",
+      "budget": 15000,
+      "deposit": 2000,
+      "balance": 13000,
+      "reason": "商家写「大理石」，偏厂家合同；茶几台面在此包内不得擅删"
+    },
+    {
+      "item": "厨房台面岩板定金与尾款",
+      "brand": "德利丰",
+      "model": "极光白",
+      "budget": 6300,
+      "deposit": 1000,
+      "balance": 5300,
+      "reason": "可能官方/经销商而非淘宝零售；可留意但不能默认必须搜到"
+    },
+    {
+      "item": "生活阳台柜",
+      "recorded": 2300,
+      "reason": "定制柜，补款300后已付清，不强制淘宝"
+    },
+    {
+      "item": "主卫门/次卫门/阳台门",
+      "recorded": [
+        1300,
+        1535,
+        1800
+      ],
+      "reason": "商家待定，尾款口径4,635已付，未必在淘宝"
+    },
+    {
+      "item": "浴室柜/淋浴房/卫生间吊顶合同款",
+      "recorded_group": 14331.01,
+      "reason": "已订商家，合同款不强制淘宝；转角插座退款113.27如在电商则核销"
+    },
+    {
+      "item": "全屋定制首付款+尾款",
+      "recorded": [
+        20000,
+        62338
+      ],
+      "date_hint": "尾款2026-06-14",
+      "reason": "合同款不查淘宝；只抽检增项/裤架退款"
+    },
+    {
+      "item": "沙发",
+      "recorded": 12800,
+      "paid": 6400,
+      "unpaid": 6400,
+      "date_hint": "2026-09-08选购",
+      "reason": "无正文电商订单前不查"
+    }
+  ],
+  "already_matched_or_in_taobao_files": [
+    {
+      "order_id": "5127882805035053647",
+      "date": "2026-10-20",
+      "item": "源氏木语实木伸缩茶几/茶台一体",
+      "paid": 2651.99,
+      "status": "已签收安装未确认收货",
+      "note_id": "总管/装修/08-成品家具/04-茶几&茶台&边几.md",
+      "action": "已纳入proposed草稿，扫描时标记已匹配，勿再加"
+    },
+    {
+      "order_id": "5120876377812062829",
+      "date": "2026-06-18",
+      "item": "费洛可宋式茶桌",
+      "paid": 1454.07,
+      "status": "全额退款",
+      "action": "不计成交；笔记已按1,454移除"
+    },
+    {
+      "order_id": "5127804721648209221",
+      "date": "2026-10-06",
+      "item": "亮奢圆管硬杆天际线灯",
+      "paid": 647.0,
+      "status": "交易成功已签收",
+      "note_id": "总管/装修/06-全屋智能/03-各种灯.md",
+      "action": "已纳入proposed草稿，勿再加"
+    },
+    {
+      "order_id": "5120231511193036001",
+      "date": "2026-06-17",
+      "item": "Yeelight/易来灵犀4.0吸顶灯书房",
+      "paid": 251.23,
+      "status": "已在各种灯入账",
+      "action": "已匹配"
+    },
+    {
+      "order_id": "5125061415296017637",
+      "date": "2026-07-21",
+      "item": "聚有光灯带24V电源",
+      "paid": 45.6,
+      "status": "对应灯带公卫60W变压器",
+      "action": "已匹配"
+    },
+    {
+      "order_id": "5127368222297026819",
+      "date": "2026-08-16",
+      "item": "聚有光岛台灯片12张+400W电源×2",
+      "paid": 1224.0,
+      "line_hint": "86.58×12+142.54×2=1324.04，实付1224含支付优惠约100",
+      "conflict": "笔记按退2张记1150.88，首批页未见退款成功",
+      "action": "第三批必须核退款；禁止再把1224整单加一次"
+    }
+  ],
+  "purchased_items_to_match": [
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "主卫龙头",
+      "brand": "潜水艇",
+      "qty": 1,
+      "paid": 450.0,
+      "budget": 450.0,
+      "queries": [
+        "潜水艇 龙头",
+        "面盆龙头 潜水艇"
+      ],
+      "date_window": "约2026-05至618前后",
+      "last_accounted": "分项updated 2026-05-13，可能更早下单",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "次卫龙头",
+      "brand": "潜水艇",
+      "qty": 1,
+      "paid": 450.0,
+      "budget": 450.0,
+      "queries": [
+        "潜水艇 龙头"
+      ],
+      "date_window": "约2026-05至618前后",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "主卫马桶",
+      "brand": "九牧",
+      "model": "zs860",
+      "qty": 1,
+      "paid": 2611.2,
+      "list_or_pre_rebate": 2734.24,
+      "rebate": -123.04,
+      "queries": [
+        "九牧 zs860",
+        "九牧 马桶 860",
+        "九牧ZS860"
+      ],
+      "match_hint": "实付2611.20或原价附近2734.24",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "次卫马桶",
+      "brand": "九牧",
+      "model": "sq8450",
+      "qty": 1,
+      "paid": 1100.0,
+      "queries": [
+        "九牧 sq8450",
+        "九牧SQ8450",
+        "九牧 马桶"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "主卫花洒",
+      "brand": null,
+      "merchant": "广东",
+      "paid": 1058.0,
+      "includes": "恒温阀芯+180",
+      "qty": 1,
+      "queries": [
+        "花洒 恒温",
+        "花洒 1058"
+      ],
+      "match_hint": "含阀芯，可能同单或拆单；两套花洒各1058",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "次卫花洒",
+      "brand": null,
+      "merchant": "广东",
+      "paid": 1058.0,
+      "includes": "恒温阀芯+180",
+      "qty": 1,
+      "queries": [
+        "花洒 恒温"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "卫浴五金层板",
+      "brand": null,
+      "material": "不锈钢层板",
+      "paid": 839.0,
+      "parts": "材料634+运费205",
+      "qty": null,
+      "queries": [
+        "不锈钢层板",
+        "壁龛 层板",
+        "卫浴层板"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "厨房水槽",
+      "merchant": "广东",
+      "paid": 786.0,
+      "queries": [
+        "水槽",
+        "厨房水槽"
+      ],
+      "date_hint": "2026-06-18预算变化曾把水槽从836更正为786；已安装2026-08",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "餐边柜水槽",
+      "merchant": "广东",
+      "paid": 344.0,
+      "queries": [
+        "水槽",
+        "迷你水槽",
+        "小水槽",
+        "餐边柜 水槽"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "厨房龙头",
+      "merchant": "广东",
+      "paid": 359.0,
+      "queries": [
+        "厨房龙头",
+        "水槽龙头"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "餐边柜龙头",
+      "merchant": "广东",
+      "paid": 309.0,
+      "queries": [
+        "龙头",
+        "餐边柜 龙头"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "轻松抽碗篮",
+      "paid": 1690.0,
+      "queries": [
+        "轻松抽",
+        "抽碗篮",
+        "碗篮"
+      ],
+      "date_hint": "预算变化曾改预算口径，最终按实付1690回填",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "高深拉篮",
+      "paid": 1140.0,
+      "queries": [
+        "高深拉篮",
+        "拉篮"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "调味拉篮",
+      "paid": 822.15,
+      "queries": [
+        "调味拉篮",
+        "调味篮"
+      ],
+      "date_hint": "2026-06-16购买记录，原预算700",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "皂液器",
+      "merchant": "广东",
+      "paid": 149.0,
+      "queries": [
+        "皂液器",
+        "给皂器"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/10-生活阳台.md",
+      "category": "主材/生活阳台",
+      "name": "柜门铰链（2个装）",
+      "paid": 20.9,
+      "qty": 1,
+      "pack": "2个装",
+      "date": "2026-09-20",
+      "channel": "tmall",
+      "queries": [
+        "铰链",
+        "液压合页",
+        "柜门铰链",
+        "不锈钢液压合页"
+      ],
+      "match_hint": "金额20.90、2026-09-20天猫；笔记当时运输中预计09-22送达，扫描核签收。勿重复计",
+      "eta_recorded": "2026-09-22",
+      "status": "已购"
+    },
+    {
+      "note_id": "总管/装修/05-主材/10-生活阳台.md",
+      "category": "主材/生活阳台",
+      "name": "台盆冷热水角阀",
+      "paid": 63.54,
+      "queries": [
+        "角阀",
+        "冷热角阀",
+        "台盆角阀"
+      ],
+      "date_hint": "2026-08-25预算变化入账",
+      "match_hint": "与扫地机角阀46.87、拟购餐边柜角阀分开",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/06-室内门.md",
+      "category": "主材/室内门",
+      "name": "主卧门+次卧门+书房门",
+      "brand": "独白",
+      "merchant": "独白木门",
+      "list_total": 6345.0,
+      "list_parts": [
+        2473,
+        2473,
+        1399
+      ],
+      "paid": 5693.0,
+      "allocated": [
+        2218.88,
+        2218.88,
+        1255.24
+      ],
+      "queries": [
+        "独白",
+        "独白木门",
+        "室内门"
+      ],
+      "date_window": "标签6·18/网购",
+      "match_hint": "可能一单优惠后5693，或分三单接近原价再优惠；按套匹配勿把5693再加三门原价",
+      "channel": "taobao_or_tmall_possible",
+      "status": "已购"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/02-窗帘.md",
+      "category": "装饰/窗帘",
+      "name": "客厅电机+轨道",
+      "paid": 970.25,
+      "length_m": 6.7,
+      "queries": [
+        "窗帘电机",
+        "窗帘轨道",
+        "金蝉",
+        "电动窗帘"
+      ],
+      "brand_hint": "分项相关文档写迷瞪·金蝉，品牌待扫描验证",
+      "date_window": "标签6·18，分项updated 2026-07-05",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/02-窗帘.md",
+      "category": "装饰/窗帘",
+      "name": "主卧电机+轨道",
+      "paid": 727.34,
+      "length_m": 3.7,
+      "queries": [
+        "窗帘电机",
+        "窗帘轨道",
+        "金蝉"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/02-窗帘.md",
+      "category": "装饰/窗帘",
+      "name": "厨房百叶帘（含电机）",
+      "paid": 762.99,
+      "length_m": 1.45,
+      "queries": [
+        "百叶帘",
+        "电动百叶",
+        "厨房 窗帘",
+        "金蝉"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/00-装饰用品总表.md",
+      "category": "装饰/屏风",
+      "name": "主卧屏风材料与五金",
+      "paid": 626.5,
+      "date_hint": "2026-06-17预算变化，原预算2000改亚克力板+五金",
+      "queries": [
+        "屏风",
+        "亚克力",
+        "屏风五金"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/01-洗烘套装.md",
+      "category": "家电/洗烘",
+      "name": "洗烘套装",
+      "brand": "COLMO",
+      "model": "新象X2 / Colmo X2",
+      "paid": 12000.0,
+      "total_with_accessory": 12026.11,
+      "queries": [
+        "COLMO",
+        "科沐",
+        "新象X2",
+        "COLMO X2",
+        "洗烘套装"
+      ],
+      "match_hint": "主机约12000，勿把含三通的12026.11再加一次三通",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/01-洗烘套装.md",
+      "category": "家电/洗烘辅料",
+      "name": "洗衣机下水三通",
+      "paid": 26.11,
+      "date_hint": "2026-08-25入账",
+      "queries": [
+        "三通",
+        "下水三通",
+        "洗衣机三通"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/冰洗显示",
+      "name": "冰箱+电视",
+      "brand": [
+        "COLMO",
+        "TCL"
+      ],
+      "model": [
+        "新象X1A",
+        "Q10LPRO"
+      ],
+      "paid": 17300.0,
+      "queries": [
+        "COLMO X1A",
+        "新象X1A",
+        "TCL Q10LPRO",
+        "Q10L"
+      ],
+      "match_hint": "两件合计17300，按行拆分，禁止用17300计两次",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/厨电",
+      "name": "烟机灶具烤箱三件套",
+      "brand": "德普",
+      "model": [
+        "C7Pro",
+        "D5Max",
+        "TD55Pro"
+      ],
+      "paid": 9417.0,
+      "match_hint": "返现后9417，可能多单或一套；按型号匹配",
+      "queries": [
+        "德普 C7Pro",
+        "德普 D5Max",
+        "德普 TD55Pro",
+        "德普 烟机",
+        "德普 烤箱"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/洗碗机",
+      "name": "洗碗机",
+      "brand": "美的",
+      "model": "GX6000SMAX",
+      "paid": 4600.0,
+      "queries": [
+        "美的 GX6000SMAX",
+        "GX6000",
+        "美的 洗碗机"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/扫地机",
+      "name": "扫地机器人",
+      "brand": "追觅",
+      "model": "X50Pro 滚筒版",
+      "paid": 3128.0,
+      "total_with_accessory": 3174.87,
+      "date": "2026-05-20",
+      "queries": [
+        "追觅 X50Pro",
+        "追觅X50",
+        "滚筒版"
+      ],
+      "match_hint": "主机3128，加角阀后总表3174.87",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/扫地机辅料",
+      "name": "扫地机角阀",
+      "paid": 46.87,
+      "date_hint": "2026-08-25入账",
+      "queries": [
+        "角阀"
+      ],
+      "match_hint": "不要和生活阳台63.54、餐边柜拟购角阀混为一谈",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/净水",
+      "name": "餐边柜净热一体",
+      "brand": "美息",
+      "paid": 3579.2,
+      "queries": [
+        "美息",
+        "净热一体",
+        "净饮机"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/净水",
+      "name": "前置+软水+净水+垃圾处理器",
+      "brand": [
+        "小鱼儿",
+        null,
+        "小鱼儿",
+        null
+      ],
+      "model": [
+        "前置（未写型号）",
+        "RS-1000Pro",
+        "T1200",
+        "K1S Pro"
+      ],
+      "paid": 7071.61,
+      "queries": [
+        "小鱼儿 前置",
+        "RS-1000Pro",
+        "小鱼儿 T1200",
+        "K1S Pro",
+        "软水机",
+        "垃圾处理器"
+      ],
+      "match_hint": "四件合计7071.61，按行拆，禁止整包金额重复加",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/浴霸",
+      "name": "主卫浴霸",
+      "brand": "奥普",
+      "model": "FY-Pro+",
+      "queries": [
+        "奥普 FY-Pro",
+        "奥普 浴霸",
+        "AUPU"
+      ],
+      "match_hint": "与次卫小米P1、安装费合计2308已付清，按行拆",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/浴霸",
+      "name": "次卫浴霸",
+      "brand": "小米",
+      "model": "P1",
+      "queries": [
+        "小米 浴霸 P1",
+        "米家 浴霸"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/晾衣",
+      "name": "电动晾衣架",
+      "brand": "邦先生",
+      "model": "M35A",
+      "paid": 831.26,
+      "queries": [
+        "邦先生 M35A",
+        "邦先生 晾衣架"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/00-家电总表.md",
+      "category": "家电/壁炉",
+      "name": "壁炉",
+      "brand": "小米",
+      "paid": 1387.7,
+      "date_hint": "2026-06-17预算变化按实付回填",
+      "queries": [
+        "小米 壁炉",
+        "米家 壁炉"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/02-床&床垫.md",
+      "category": "成品家具",
+      "name": "床垫",
+      "brand": "栖作",
+      "model": "裸感3代",
+      "paid": 3579.0,
+      "date_hint": "分项updated 2026-06-17",
+      "queries": [
+        "栖作",
+        "裸感3代",
+        "栖作 床垫"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/02-床&床垫.md",
+      "category": "成品家具",
+      "name": "床架",
+      "paid": 2092.0,
+      "queries": [
+        "床架"
+      ],
+      "date_hint": "2026-06-17预算变化，原预算2000",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/11-其余杂项/01-辅料.md",
+      "category": "杂项/辅料",
+      "name": "瓦克防霉胶",
+      "brand": "瓦克",
+      "qty": 2,
+      "paid": 182.0,
+      "date_hint": "2026-08-25",
+      "queries": [
+        "瓦克 防霉胶",
+        "防霉胶"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/11-其余杂项/01-辅料.md",
+      "category": "杂项/辅料",
+      "name": "三芯电线",
+      "length_m": 10,
+      "paid": 96.0,
+      "date_hint": "2026-08-25",
+      "queries": [
+        "三芯电线",
+        "电线 10米"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/11-其余杂项/01-辅料.md",
+      "category": "杂项/辅料",
+      "name": "地漏",
+      "qty": 7,
+      "paid": null,
+      "note": "已购并付清，单价未在总表摘出，需在辅料正文或订单中对7个地漏",
+      "queries": [
+        "地漏"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/03-各种灯.md",
+      "category": "全屋智能/各种灯",
+      "name": "老人房吸顶灯",
+      "brand": "易来/Yeelight",
+      "model": "灵犀4.0",
+      "paid": 277.47,
+      "queries": [
+        "易来 灵犀",
+        "Yeelight 灵犀4.0",
+        "灵犀4.0"
+      ],
+      "match_hint": "与书房251.23可能同店不同单；老人房订单未在前两批JSON中",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/02-灯带.md",
+      "category": "全屋智能/灯带",
+      "name": "SMD/COB灯带、型材、变压器、岛台灯片等已记3,043.55",
+      "paid": 3043.55,
+      "pending_profile_m": 41.2,
+      "pending_amount": 144.2,
+      "pvc_cover": "2.7m待核价",
+      "queries": [
+        "灯带",
+        "灯槽",
+        "型材",
+        "变压器",
+        "岛台灯片",
+        "聚有光",
+        "登弗",
+        "黄小雨"
+      ],
+      "match_hint": "08-25后灯槽/橱柜灯候选见第二批JSON，待第三批；已记14.20型材可能对2026-04-12单",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/04-开关&插座.md",
+      "category": "全屋智能/开关插座",
+      "name": "已购开关插座汇总（勿重计）",
+      "paid": 3571.22,
+      "budget": 4431.22,
+      "unpaid": 860.0,
+      "details": [
+        "公牛正五孔46×9.24≈425.04（实付总价曾记511.24含单开/16A）",
+        "领普正五孔11个174.50",
+        "轨道插座2个624.80（2026-06-11）",
+        "E3PRO三开13个790.62（含08-17补9个实付566.82）",
+        "领普E5×4=400",
+        "小米屏幕2×344=688",
+        "温控已购1个240，尚欠3个",
+        "插排45.68+出线盒59.48+空白面板17.74+19.00"
+      ],
+      "queries": [
+        "公牛 五孔",
+        "领普 E3PRO",
+        "领普 E5",
+        "轨道插座",
+        "小米 屏幕开关",
+        "温控三合一"
+      ],
+      "match_hint": "已付3,571.22含08-25空白面板19；总表旧句3,552.22勿再加19",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/05-网关&硬件.md",
+      "category": "全屋智能/网络硬件",
+      "name": "已购网络与智能硬件",
+      "paid": 5023.0,
+      "models": [
+        "锐捷 RG-EG209MG-P 1201",
+        "锐捷 RG-EAP272MG ×2=1254",
+        "锐捷 RG-EAP172MG ×2=982",
+        "小米网管325",
+        "今闪VRF+ 759",
+        "小爱Pro 270",
+        "ES5侧装传感器×4=232"
+      ],
+      "queries": [
+        "锐捷 EG209",
+        "EAP272",
+        "EAP172",
+        "小米网关",
+        "今闪 VRF",
+        "小爱 Pro",
+        "ES5"
+      ],
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/01-筒射灯.md",
+      "category": "全屋智能/筒射灯",
+      "name": "筒射灯已结清",
+      "paid": 3045.85,
+      "details": [
+        "星月影55°筒灯7×73.71≈516",
+        "易来Z1 90°筒灯1×155",
+        "易来Z1 36°射灯1×155",
+        "星月影36°射灯23×72.78≈1674",
+        "主卫新增筒灯4个545.85=131.85+414"
+      ],
+      "queries": [
+        "星月影",
+        "易来 Z1",
+        "筒灯",
+        "射灯"
+      ],
+      "date_hint": "分项updated 2026-07-24，主卫新增已付清",
+      "status": "已购",
+      "channel": "taobao_or_tmall_possible"
+    }
+  ],
+  "pending_items_to_find": [
+    {
+      "note_id": "总管/装修/05-主材/08-卫浴.md",
+      "category": "主材/卫浴",
+      "name": "电热毛巾架",
+      "location": [
+        "主卫",
+        "次卫"
+      ],
+      "qty": 2,
+      "budget_each": 1000.0,
+      "budget_total": 2000.0,
+      "paid": 0,
+      "queries": [
+        "电热毛巾架",
+        "毛巾架"
+      ],
+      "last_accounted": "购买清单仍待购，无已付",
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/09-厨房五金.md",
+      "category": "主材/厨房五金",
+      "name": "餐边柜龙头角阀",
+      "paid": null,
+      "note": "正文写「单买，已列入10.11准备」，是否已买未在本页金额中。勿与生活阳台角阀63.54、扫地机角阀46.87合并",
+      "queries": [
+        "角阀",
+        "龙头角阀"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/05-主材/04-踢脚线.md",
+      "category": "主材/踢脚线",
+      "name": "踢脚线及结构胶/美容胶",
+      "budget": 2500.0,
+      "paid": 0,
+      "frontmatter_status": "未开始",
+      "updated": "2026-05-18",
+      "queries": [
+        "踢脚线",
+        "踢脚",
+        "结构胶",
+        "美容胶"
+      ],
+      "match_hint": "笔记无已购记录，任何相关成交都可能是未入账",
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/02-窗帘.md",
+      "category": "装饰/窗帘",
+      "name": "全屋帘布及次卧/书房窗帘配置",
+      "budget_remaining": 2539.42,
+      "curtain_budget_total": 5000.0,
+      "lengths": {
+        "次卧_m": 3,
+        "书房_m": 2.7,
+        "客厅纱帘_m": 6.7,
+        "主卧布纱_m": 3.7
+      },
+      "queries": [
+        "窗帘布",
+        "帘布",
+        "纱帘",
+        "金蝉 帘布"
+      ],
+      "match_hint": "已付三笔轨道/百叶勿重复计入帘布",
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/00-装饰用品总表.md",
+      "category": "装饰",
+      "name": "摆件饰品",
+      "budget": 500,
+      "paid": 0,
+      "queries": [
+        "摆件",
+        "饰品"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/00-装饰用品总表.md",
+      "category": "装饰",
+      "name": "床上用品",
+      "budget": 1000,
+      "paid": 0,
+      "queries": [
+        "床上用品",
+        "四件套",
+        "床品"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/00-装饰用品总表.md",
+      "category": "装饰",
+      "name": "地毯",
+      "budget": 500,
+      "paid": 0,
+      "queries": [
+        "地毯"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/10-装饰用品/00-装饰用品总表.md",
+      "category": "装饰",
+      "name": "绿植",
+      "budget": 1000,
+      "paid": 0,
+      "queries": [
+        "绿植",
+        "盆栽"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/09-大小家电/01-洗烘套装.md",
+      "category": "家电/洗烘辅料",
+      "name": "4分口洗衣机专用水龙头",
+      "paid": 0,
+      "listed_as": "附件待备，正文未标已购金额",
+      "queries": [
+        "洗衣机水龙头",
+        "4分 水龙头",
+        "专用水龙头"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/06-床头柜.md",
+      "category": "成品家具",
+      "name": "床头柜",
+      "qty": 2,
+      "budget_each": 800,
+      "budget_total": 1600,
+      "paid": 0,
+      "status": "未开始/待定",
+      "queries": [
+        "床头柜"
+      ],
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/03-餐桌&椅子.md",
+      "category": "成品家具",
+      "name": "餐桌椅",
+      "budget": 2000,
+      "paid": 0,
+      "queries": [
+        "餐桌",
+        "餐椅",
+        "餐椅组合"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/05-光厅鞋柜&斗柜.md",
+      "category": "成品家具",
+      "name": "鞋柜/斗柜",
+      "budget": 2000,
+      "paid": 0,
+      "queries": [
+        "鞋柜",
+        "斗柜"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/04-茶几&茶台&边几.md",
+      "category": "成品家具",
+      "name": "茶几腿",
+      "budget": 1000,
+      "paid": 0,
+      "queries": [
+        "茶几腿",
+        "茶几支架"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/08-成品家具/04-茶几&茶台&边几.md",
+      "category": "成品家具",
+      "name": "边几（及可能的茶椅）",
+      "budget": 500,
+      "paid": 0,
+      "already_candidate": {
+        "order_id": "5127873192055209221",
+        "date": "2026-11-11",
+        "seller": "源氏木语",
+        "paid": 1411.9,
+        "items": "实木边几+榻榻米茶椅",
+        "hint": "用途未明，先单列；按行拆分不可整单重复"
+      },
+      "queries": [
+        "边几",
+        "茶椅",
+        "源氏木语 边几"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/03-各种灯.md",
+      "category": "全屋智能/各种灯",
+      "name": "壁灯",
+      "qty": 4,
+      "budget_each": 100,
+      "budget_remaining_after_draft": "天际灯已拟入账，壁灯仍待购",
+      "queries": [
+        "壁灯"
+      ],
+      "already_candidates": [
+        "10/05千禧黄洞石壁灯净379.45可归壁灯但待第三批落账",
+        "10/21远光多壁灯部分退款净141.43勿用整单776.43"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/03-各种灯.md",
+      "category": "全屋智能/各种灯",
+      "name": "吊灯（含餐桌吊灯）",
+      "qty": 3,
+      "budget_recorded": "200+1500",
+      "queries": [
+        "吊灯",
+        "餐厅吊灯"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/04-开关&插座.md",
+      "category": "全屋智能/开关插座",
+      "name": "温控三合一",
+      "qty": 3,
+      "budget": 720,
+      "queries": [
+        "温控三合一",
+        "温控开关"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/04-开关&插座.md",
+      "category": "全屋智能/开关插座",
+      "name": "小夜灯",
+      "qty": 2,
+      "budget": 100,
+      "queries": [
+        "小夜灯"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/04-开关&插座.md",
+      "category": "全屋智能/开关插座",
+      "name": "网口面板",
+      "qty": 1,
+      "budget": 40,
+      "queries": [
+        "网口",
+        "网络面板"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/05-网关&硬件.md",
+      "category": "全屋智能/硬件",
+      "name": "门锁",
+      "qty": 1,
+      "budget": 2000,
+      "paid": 0,
+      "queries": [
+        "门锁",
+        "智能门锁",
+        "指纹锁"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    },
+    {
+      "note_id": "总管/装修/06-全屋智能/02-灯带.md",
+      "category": "全屋智能/灯带",
+      "name": "SMD型材41.2m及PVC盖板2.7m",
+      "budget_known": 144.2,
+      "pvc": "待核价",
+      "queries": [
+        "灯槽",
+        "铝槽",
+        "型材",
+        "PVC盖板"
+      ],
+      "status": "待购或笔记未记购买",
+      "channel": "taobao_or_tmall_possible"
+    }
+  ],
+  "refunded_items_to_recognize": [
+    {
+      "note_id": "总管/装修/05-主材/03-石材.md",
+      "category": "主材/石材",
+      "name": "原岛台岩板订单",
+      "paid_then_refunded": 6580.4,
+      "queries": [
+        "岩板",
+        "岛台 岩板",
+        "德利丰"
+      ],
+      "match_hint": "必须识别为全额退款，禁止重新计入；现岛台改综合包包覆",
+      "status": "已退款，不计成交"
+    },
+    {
+      "note_id": "总管/装修/01-总体计划/03-购买清单.md",
+      "category": "主材/浴室柜辅料",
+      "name": "浴室柜转角插座",
+      "refund": 113.27,
+      "date_hint": "2026-08-25预算变化",
+      "queries": [
+        "转角插座",
+        "浴室柜 插座"
+      ],
+      "match_hint": "已从浴室柜已付14,331.01中剔除，勿加回",
+      "status": "已退款，不计成交"
+    },
+    {
+      "note_id": "总管/装修/07-全屋定制/00-全屋定制总表.md",
+      "category": "全屋定制",
+      "name": "顶装阻尼收纳裤架",
+      "qty": 2,
+      "refund": 340.0,
+      "queries": [
+        "裤架",
+        "阻尼 裤架",
+        "收纳裤架"
+      ],
+      "match_hint": "已退款不再计入82,338；扫描仅核销",
+      "status": "已退款，不计成交"
+    }
+  ],
+  "search_aliases": {
+    "COLMO": [
+      "科沐",
+      "Colmo",
+      "新象"
+    ],
+    "Yeelight": [
+      "易来",
+      "灵犀"
+    ],
+    "追觅": [
+      "dreame",
+      "X50"
+    ],
+    "九牧": [
+      "JOMOO",
+      "jomoo"
+    ],
+    "独白": [
+      "独白木门"
+    ],
+    "金蝉": [
+      "迷瞪·金蝉",
+      "窗帘电机"
+    ],
+    "德利丰": [
+      "岩板",
+      "极光白"
+    ],
+    "邦先生": [
+      "Mr.Bond",
+      "晾衣架"
+    ],
+    "奥普": [
+      "AUPU",
+      "FY-Pro"
+    ],
+    "德普": [
+      "Depelec",
+      "C7Pro",
+      "D5Max",
+      "TD55Pro"
+    ],
+    "潜水艇": [
+      "面盆龙头"
+    ],
+    "栖作": [
+      "裸感"
+    ],
+    "源氏木语": [
+      "茶台",
+      "伸缩茶几",
+      "边几"
+    ],
+    "聚有光": [
+      "灯带",
+      "灯片",
+      "变压器"
+    ]
+  },
+  "counts": {
+    "purchased_to_match": 45,
+    "pending_to_find": 21,
+    "refunded_to_recognize": 3,
+    "already_in_taobao_files": 6
+  }
+}

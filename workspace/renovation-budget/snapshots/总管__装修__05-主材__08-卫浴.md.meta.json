@@ -1,0 +1,13 @@
+{
+  "id": "总管/装修/05-主材/08-卫浴.md",
+  "title": "08-卫浴",
+  "folder": "总管/装修/05-主材",
+  "modifiedAt": "2026-07-29T06:49:10.000Z",
+  "bodyTruncated": false,
+  "source_asset": "af028a32874d7017fadb92045c58f3e5e1a624fd2ee1227203ad0d736fc69d8a.txt",
+  "given_order_index": 4,
+  "expected_for_this_file_slot": "总管/装修/05-主材/08-卫浴.md",
+  "id_matches_given_order": true,
+  "body_chars": 1261,
+  "snapshot": "/workspace/renovation-budget/snapshots/总管__装修__05-主材__08-卫浴.md"
+}

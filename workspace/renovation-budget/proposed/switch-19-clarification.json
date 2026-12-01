@@ -1,0 +1,20 @@
+{
+  "conclusion": "19元不是漏记账，而是全屋智能总表待采购状态句过期。正式金额不必因这19元改动。",
+  "math": {
+    "stale_sentence_paid": 3552.22,
+    "blank_panel_2026_08_25": 19.0,
+    "sum": 3571.22,
+    "leaf_table_paid": 3571.22,
+    "unpaid_unchanged": 860.0,
+    "budget": 4431.22
+  },
+  "leaf_line_items_sum_ok": true,
+  "already_in": [
+    "04-开关&插座 采购表末行空白面板19.00",
+    "2026-08-25 预算变化：全屋智能含空白面板19.00",
+    "00-全屋智能总表细则已付3,571.22"
+  ],
+  "stale_at": "00-全屋智能总表 待采购句「已付 3,552.22」",
+  "file_mtime_vs_frontmatter": "开关笔记 modifiedAt 2026-09-30 01:04（Asia/Shanghai）只因可视电话为开发商原有的说明，金额仍是08-25口径。",
+  "gateway_consistent": true
+}

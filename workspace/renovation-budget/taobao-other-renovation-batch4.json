@@ -1,0 +1,559 @@
+{
+  "metadata": {
+    "created_at": "2026-11-17",
+    "timezone": "Asia/Shanghai",
+    "source": "淘宝已买到的宝贝搜索、订单详情；matching-reference.json与proposed/remaining-categories.json（仅用于匹配防重）",
+    "read_only": true,
+    "date_filter": "无；按全部历史记录搜索",
+    "base_order_history_page_count_seen": 64,
+    "search_limit": "最多15笔完整相关订单；本批打开11笔相关/匹配订单详情，未扩展非本批类别。",
+    "deduplication": "订单按order_id记录；与原已记窗帘匹配记录标记，不再重复计入。",
+    "scope_note": "交易金额、优惠、退款、物流只记录可见证据；退款商品是否仍留存单独列示；不修改Obsidian，不确认收货/申请退款/购买/联系卖家。",
+    "refund_detail_limit": "退款金额/其他权益分拆来自厨房百叶订单详情逐商品摘要；未单独打开退款子单详情页，因此refund_suborder_id保持null。"
+  },
+  "search_coverage": [
+    {
+      "keyword": "床头柜",
+      "visible_order_hits": 0,
+      "pages_observed": 0,
+      "status": "本次搜索无命中"
+    },
+    {
+      "keyword": "餐桌",
+      "visible_order_hits": 2,
+      "pages_observed": 1,
+      "relevant_new_orders": 0,
+      "notes": "一条电动升降电脑桌非餐桌；另一条费洛可茶桌已在首批记录且全额退款，排除重复。"
+    },
+    {
+      "keyword": "餐椅",
+      "visible_order_hits": 0,
+      "pages_observed": 0,
+      "notes": "11/11茶椅候选通过既有matching-reference订单号单独核对；关键词餐椅本身无命中。"
+    },
+    {
+      "keyword": "鞋柜",
+      "visible_order_hits": 4,
+      "pages_observed": 1,
+      "relevant_new_orders": 1,
+      "matched_ids": [
+        "5127873192055154030"
+      ],
+      "notes": "另有照明类“鞋柜灯”订单已在照明批次；旧鞋架/鞋类不计。"
+    },
+    {
+      "keyword": "斗柜",
+      "visible_order_hits": 0,
+      "pages_observed": 0,
+      "status": "本次搜索无命中"
+    },
+    {
+      "keyword": "窗帘",
+      "visible_order_hits": 6,
+      "pages_observed": 1,
+      "relevant_order_ids": [
+        "5127818004207017637",
+        "5127374955030026819",
+        "5127355479032163212",
+        "5120876377812118020",
+        "5120876377812026819",
+        "5120876377812017637"
+      ],
+      "notes": "3笔既有窗帘记录与3笔新见订单/补差/服务；一笔既有厨房百叶单全额退款。"
+    },
+    {
+      "keyword": "帘布",
+      "visible_order_hits": 75,
+      "pages_observed": 3,
+      "page_hit_counts": [
+        26,
+        26,
+        23
+      ],
+      "relevant_new_unique_orders_beyond_窗帘_query": 0,
+      "notes": "搜索较宽泛，结果主要为服装、抹布、布基胶带等；三页均快速筛读，未发现额外装修帘布订单。"
+    },
+    {
+      "keyword": "毛巾架",
+      "visible_order_hits": 3,
+      "pages_observed": 1,
+      "relevant_new_orders": 1,
+      "matched_ids": [
+        "5127882805035017637"
+      ],
+      "notes": "另两项为普通擦手巾/旧浴室挂架，非本次电热毛巾架预算项。"
+    },
+    {
+      "keyword": "门锁",
+      "visible_order_hits": 1,
+      "pages_observed": 1,
+      "relevant_new_orders": 1,
+      "matched_ids": [
+        "5127581882161127202"
+      ]
+    },
+    {
+      "keyword": "踢脚线",
+      "visible_order_hits": 3,
+      "pages_observed": 1,
+      "relevant_new_orders": 1,
+      "matched_ids": [
+        "5127368439174017637"
+      ],
+      "notes": "另有照明灯材订单已在灯具批次、墙面阴影缝型材不属于明确踢脚线。"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "5127873192055209221",
+      "order_date": "2026-11-11",
+      "seller": "源氏木语官方旗舰店",
+      "items": [
+        {
+          "name": "源氏木语实木边几",
+          "spec": "0.71米实木面边几，710×290×505mm，H00J64",
+          "quantity": 1,
+          "line_amount_yuan": 835.39
+        },
+        {
+          "name": "源氏木语实木榻榻米茶椅",
+          "spec": "橡木胡桃色，0.48米，仿棉麻砂砾白，480×560×500mm，H83S17",
+          "quantity": 1,
+          "line_amount_yuan": 576.51
+        }
+      ],
+      "paid_total_yuan": 1411.9,
+      "gross_item_total_yuan": 2133.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 149.4,
+        "官方立减": 323.9,
+        "红包消费券": 247.8
+      },
+      "transaction_status": "卖家已发货，订单待自动确认",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 1411.9,
+      "logistics_status": "运输中：快件从青岛分拨发出，正在发往成都市；包裹1/1，百世快运",
+      "retention_status": "在途，未见签收；不作为已留存商品",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127873192055209221",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reference_status": "matching-reference中原有候选1411.90；本记录用于完成商品级拆分及物流核验，不重复计入新增合计。",
+      "purpose": "边几/茶椅用途按商品名称记录；预算分配不推测。",
+      "budget_countable_under_current_rule": true,
+      "current_accounting_note": "2026-11-17 steering update: 已付款且未见成功退款，实付1411.90元可正常计入已付预算；“在途、未签收”仅为物流/实物状态，不再作为预算排除条件。"
+    },
+    {
+      "order_id": "5127882805035017637",
+      "order_date": "2026-10-20",
+      "seller": "六麦智能电热毛巾架",
+      "items": [
+        {
+          "name": "六麦电热毛巾架",
+          "spec": "QB白色左暗，80cm",
+          "quantity": 1,
+          "line_amount_yuan": 1162.1
+        },
+        {
+          "name": "六麦电热毛巾架",
+          "spec": "QB白色右暗，80cm",
+          "quantity": 1,
+          "line_amount_yuan": 1162.1
+        }
+      ],
+      "paid_total_yuan": 2324.2,
+      "gross_item_total_yuan": 4358.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "淘金币抵扣": 292.31,
+        "官方立减": 654.0,
+        "红包消费券": 277.49,
+        "店铺优惠": 810.0
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 2324.2,
+      "logistics_status": "已签收；德邦快递包裹显示共2件，详情记载放家门口签收",
+      "retention_status": "已签收，尚未确认收货；按用户规则标注到货",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127882805035017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reference_budget_yuan": 2000,
+      "budget_comparison_note": "按订单实付比已知电热毛巾架预算2000元高324.20元；仅供对账，不修改笔记。"
+    },
+    {
+      "order_id": "5127873192055154030",
+      "order_date": "2026-11-11",
+      "seller": "余作旗舰店",
+      "items": [
+        {
+          "name": "实木鞋柜",
+          "spec": "深37cm、4门、1.65m，无抽屉款",
+          "quantity": 1,
+          "line_amount_yuan": 1898.09
+        }
+      ],
+      "paid_total_yuan": 1898.09,
+      "gross_item_total_yuan": 2625.22,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "官方立减": 394.0,
+        "红包消费券": 333.13
+      },
+      "transaction_status": "卖家已发货，订单待自动确认",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 1898.09,
+      "logistics_status": "已签收（1/1件）；百世快运",
+      "retention_status": "已签收，尚未确认收货；按用户规则标注到货",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127873192055154030",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reference_budget_yuan": 2000,
+      "purpose": "与鞋柜/斗柜待购项相符；不重复分摊整单金额。"
+    },
+    {
+      "order_id": "5127581882161127202",
+      "order_date": "2026-11-06",
+      "seller": "百亿补贴品牌优选",
+      "items": [
+        {
+          "name": "鹿客V5Max长续航智能门锁",
+          "spec": "V5MAX长续航黑武士/左开，上门安装",
+          "quantity": 1,
+          "line_amount_yuan": 1350.91
+        }
+      ],
+      "paid_total_yuan": 1350.91,
+      "gross_item_total_yuan": 2559.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 1000.0,
+        "红包消费券": 208.09
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 1350.91,
+      "logistics_status": "已签收，快件显示放在家门口；顺丰速运",
+      "retention_status": "已签收，详情未显示已确认收货",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127581882161127202",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reference_match": "remaining-categories列有门锁×1待购；本单为已购候选。"
+    },
+    {
+      "order_id": "5127368439174017637",
+      "order_date": "2026-10-19",
+      "seller": "佐菲普旗舰店",
+      "items": [
+        {
+          "name": "加厚铝合金金属卡扣式地脚线",
+          "spec": "4公分E款",
+          "quantity": 50,
+          "line_amount_yuan": 662.18,
+          "display_unit_yuan": 13.24
+        }
+      ],
+      "paid_total_yuan": 662.18,
+      "gross_item_total_yuan": 670.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "红包": 7.82
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 662.18,
+      "logistics_status": "已签收；商家配送",
+      "retention_status": "已签收，尚未确认收货；按用户规则标注到货",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127368439174017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reference_budget_yuan": 2500,
+      "reference_match": "remaining-categories列踢脚线待购；本单相关。"
+    },
+    {
+      "order_id": "5127374955030026819",
+      "order_date": "2026-10-20",
+      "seller": "walsunny旗舰店",
+      "items": [
+        {
+          "name": "电动香格里拉窗帘/柔纱帘",
+          "spec": "SXB059温润白，半遮光、防水",
+          "quantity": 4,
+          "line_amount_yuan": 697.68,
+          "display_unit_yuan": 174.42
+        }
+      ],
+      "paid_total_yuan": 697.68,
+      "gross_item_total_yuan": 916.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "官方立减": 140.0,
+        "淘金币抵扣": 18.32,
+        "红包消费券": 60.0
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 697.68,
+      "logistics_status": "已签收；顺丰，快件经客户同意放在家门口",
+      "retention_status": "已签收，尚未确认收货；按用户规则标注到货",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127374955030026819",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "purpose": "窗帘成品；房间位置未在订单详情显示。"
+    },
+    {
+      "order_id": "5127818004207017637",
+      "order_date": "2026-10-22",
+      "seller": "walsunny旗舰店",
+      "items": [
+        {
+          "name": "定制百叶窗帘/蜂巢帘补差专拍",
+          "spec": "补差专用，单价1元",
+          "quantity": 128,
+          "line_amount_yuan": 128.0
+        }
+      ],
+      "paid_total_yuan": 128.0,
+      "gross_item_total_yuan": 128.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {},
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 128.0,
+      "logistics_status": "商家选择无需物流；暂无物流信息",
+      "retention_status": "非实物补差记录，不判断商品留存",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127818004207017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reconciliation_note": "与同店10/20窗帘订单日期接近，但订单详情未显示关联订单号；单独记录，暂不与其他订单合并。"
+    },
+    {
+      "order_id": "5127355479032163212",
+      "order_date": "2026-10-16",
+      "seller": "科创者旗舰店",
+      "items": [
+        {
+          "name": "科创智能电动窗帘定制专家专属“懒人包”服务",
+          "spec": "订单标题写“不支持7天无理由”；服务范围/具体项目未显示",
+          "quantity": 1,
+          "line_amount_yuan": 95.0
+        }
+      ],
+      "paid_total_yuan": 95.0,
+      "gross_item_total_yuan": 100.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "88VIP专享9.5折": 5.0
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "订单详情未显示退款成功",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 95.0,
+      "logistics_status": "商家选择无需物流；暂无物流信息",
+      "retention_status": "服务类订单，不适用实物留存判断",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127355479032163212",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "reconciliation_note": "明确含窗帘定制服务字样；因具体服务内容未显示，单列待分类，不并入窗帘布或轨道。"
+    },
+    {
+      "order_id": "5120876377812017637",
+      "order_date": "2026-06-18",
+      "seller": "科创者旗舰店",
+      "items": [
+        {
+          "name": "科创者mini5Pro Max电动窗帘轨道智能电机",
+          "spec": "包安装，7米内直轨",
+          "quantity": 1,
+          "line_amount_yuan": 970.25
+        }
+      ],
+      "paid_total_yuan": 970.25,
+      "gross_item_total_yuan": 1507.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 100,
+        "淘金币抵扣": 15.07,
+        "政府补贴": 171.22,
+        "红包消费券": 250.46
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "未见退款成功记录",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 970.25,
+      "logistics_status": "已签收至本人",
+      "retention_status": "已签收；不重复计入本批新增金额",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120876377812017637",
+      "reference_status": "用户及matching-reference已记客厅轨道970.25；匹配到原单，仅作证据核对。"
+    },
+    {
+      "order_id": "5120876377812118020",
+      "order_date": "2026-06-18",
+      "seller": "科创者旗舰店",
+      "items": [
+        {
+          "name": "科创者mini5Pro Max电动窗帘轨道智能电机",
+          "spec": "包安装，3.5米内直轨",
+          "quantity": 1,
+          "line_amount_yuan": 727.34
+        }
+      ],
+      "paid_total_yuan": 727.34,
+      "gross_item_total_yuan": 1155.0,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 100,
+        "淘金币抵扣": 11.55,
+        "政府补贴": 128.35,
+        "红包消费券": 187.76
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "未见退款成功记录",
+      "successful_refund_to_payment_yuan": 0,
+      "other_refund_benefits_yuan": 0,
+      "net_paid_yuan": 727.34,
+      "logistics_status": "已签收至本人",
+      "retention_status": "已签收；不重复计入本批新增金额",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120876377812118020",
+      "reference_status": "用户及matching-reference已记主卧轨道727.34；匹配到原单，仅作证据核对。"
+    },
+    {
+      "order_id": "5120876377812026819",
+      "order_date": "2026-06-18",
+      "seller": "科创者旗舰店",
+      "items": [
+        {
+          "name": "科创者智能电动铝百叶窗帘",
+          "spec": "HD-4187哑光奶白色、加密隐孔C型；不足1平米按1平米；数量3",
+          "quantity": 3,
+          "line_amount_yuan": null,
+          "refund_line_cash_yuan": 413.57,
+          "refund_line_non_cash_coupon_yuan": 74.69
+        },
+        {
+          "name": "科创者智能电动铝百叶窗帘电机",
+          "spec": "包安装，蓝牙Mesh电机+遥控器",
+          "quantity": 1,
+          "line_amount_yuan": null,
+          "refund_line_cash_yuan": 349.42,
+          "refund_line_non_cash_coupon_yuan": 63.11
+        }
+      ],
+      "paid_total_yuan": 762.99,
+      "gross_item_total_yuan": 1333.14,
+      "shipping_yuan": 0,
+      "discounts_yuan": {
+        "店铺优惠": 173.31,
+        "惊喜直降": 5,
+        "官方立减": 202,
+        "88VIP": 47.64,
+        "淘金币": 4.4,
+        "红包消费券": 137.8
+      },
+      "transaction_status": "交易关闭",
+      "refund_status": "两行均显示退款成功；订单级详情页显示原支付渠道支付宝退款合计762.99元",
+      "successful_refund_to_payment_yuan": 762.99,
+      "other_refund_benefits_yuan": 137.8,
+      "net_paid_yuan": 0,
+      "logistics_status": "详情未见发货/签收证据",
+      "retention_status": "全额退款，不计成交，不推断商品留存",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819",
+      "refund_evidence": [
+        {
+          "refund_suborder_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 413.57,
+          "non_cash_coupon_return_yuan": 74.69,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819"
+        },
+        {
+          "refund_suborder_id": null,
+          "status": "退款成功",
+          "returned_to_payment_yuan": 349.42,
+          "non_cash_coupon_return_yuan": 63.11,
+          "source_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819"
+        }
+      ],
+      "reference_status": "用户之前已记厨房百叶762.99；本次详情核对发现已全额返还原支付渠道，净额0，不能再当作留存支出。退款金额取订单详情逐行摘要；未单独打开退款子单详情页。"
+    }
+  ],
+  "refund_evidence": [
+    {
+      "order_id": "5120876377812026819",
+      "refund_suborder_id": null,
+      "status": "退款成功",
+      "returned_to_payment_yuan": 413.57,
+      "non_cash_coupon_return_yuan": 74.69,
+      "source_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819",
+      "evidence_level": "订单详情中的商品行退款摘要；未打开单独退款子单详情页"
+    },
+    {
+      "order_id": "5120876377812026819",
+      "refund_suborder_id": null,
+      "status": "退款成功",
+      "returned_to_payment_yuan": 349.42,
+      "non_cash_coupon_return_yuan": 63.11,
+      "source_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5120876377812026819",
+      "evidence_level": "订单详情中的商品行退款摘要；未打开单独退款子单详情页"
+    }
+  ],
+  "previously_recorded_or_excluded_matches": [
+    {
+      "order_id": "5120876377812062829",
+      "date": "2026-06-18",
+      "item": "费洛可实木宋式飘窗榻榻米茶桌",
+      "paid_total_yuan": 1454.07,
+      "refund_returned_to_payment_yuan": 1454.07,
+      "net_paid_yuan": 0,
+      "status": "首批文件已记录全额退款；餐桌关键词误命中但不重复记账",
+      "source_file": "/workspace/renovation-budget/taobao-priority-orders.json"
+    },
+    {
+      "order_id": "5126269430001017637",
+      "note": "鞋柜关键词命中“鞋柜灯”商品，属于照明订单，已在灯具批次，不纳入鞋柜金额。",
+      "source_file": "/workspace/renovation-budget/taobao-lighting-reconciled.json"
+    },
+    {
+      "order_id": "5127804721648209221",
+      "note": "踢脚线关键词命中天际线灯铝材，属于照明订单且既有文件已匹配，不纳入踢脚线金额。",
+      "source_file": "/workspace/renovation-budget/taobao-lighting-reconciled.json"
+    }
+  ],
+  "verification_counts": {
+    "searched_keywords": 10,
+    "full_order_details_reviewed": 11,
+    "new_or_unbooked_relevant_order_records": 8,
+    "previously_recorded_curtain_matches_reviewed": 3,
+    "separate_refund_detail_pages_opened": 0,
+    "refund_line_summaries_visible_in_order_detail": 2,
+    "orders_fully_refunded_and_not_counted": 2,
+    "orders_in_transit": 1,
+    "orders_with_unknown_physical_retention_or_service_scope": 2
+  },
+  "remaining_gaps": [
+    {
+      "order_id": "5120876377812026819",
+      "gap": "两笔退款均在订单详情显示成功及支付宝/优惠分拆，但本轮未进入独立退款子单详情页；refund_suborder_id留null。"
+    },
+    {
+      "order_id": "5127818004207017637",
+      "gap": "同店补差单与其他窗帘单的关联未在订单详情确认，保持独立记录。"
+    },
+    {
+      "category": "窗帘帘布",
+      "gap": "“帘布”宽泛搜索75笔/3页未产生新装修帘布候选；未额外尝试“窗帘布/纱帘”等新关键词。"
+    },
+    {
+      "category": "家具",
+      "gap": "床头柜、餐桌、餐椅、斗柜关键词无新的明确装修商品；11/11边几+茶椅仍在运输中。"
+    }
+  ]
+}

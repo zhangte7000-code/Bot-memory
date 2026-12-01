@@ -1,0 +1,13 @@
+{
+  "id": "总管/装修/05-主材/10-生活阳台.md",
+  "title": "10-生活阳台",
+  "folder": "总管/装修/05-主材",
+  "modifiedAt": "2026-09-21T08:57:13.296Z",
+  "bodyTruncated": false,
+  "source_asset": "915a365be4b0642198e13c5c8056e713fa1464b6add6ca5c03a6a9af981b2ae5.txt",
+  "given_order_index": 6,
+  "expected_for_this_file_slot": "总管/装修/05-主材/10-生活阳台.md",
+  "id_matches_given_order": true,
+  "body_chars": 992,
+  "snapshot": "/workspace/renovation-budget/snapshots/总管__装修__05-主材__10-生活阳台.md"
+}

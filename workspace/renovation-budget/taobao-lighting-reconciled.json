@@ -1,0 +1,1625 @@
+{
+  "metadata": {
+    "source_files": [
+      "taobao-priority-orders.json",
+      "taobao-lighting-orders-batch2.json",
+      "current round read-only Taobao order/refund pages"
+    ],
+    "created_at": "2026-11-17",
+    "scope": "合并首批、batch2及其剩余9条候选；本轮对9条候选订单及前两批6笔退款金额/净额为空的订单做了退款详情核验，并重点查岛台灯片订单5127368222297026819。",
+    "read_only": true,
+    "deduplication": "order_id与refund_id均去重；原文件未覆盖。",
+    "net_method": "实付减成功退款返还原支付方式金额；非现金优惠/红包返还另列；退款关闭不计已退。",
+    "aggregate_policy": "不输出跨订单金额总计，不将不同留存状态金额称为最终装修支出。",
+    "note": "部分Alipay钱款去向外链会要求重新登录，未输入凭据；直接不可见的支付渠道拆分保持null。"
+  },
+  "orders": [
+    {
+      "order_id": "5127873192055309604",
+      "order_date": "2026-11-11",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "LED智能调光三色橱柜灯带",
+          "spec": "24V三色、可定制长度；1米价格",
+          "quantity": 5,
+          "display_unit_or_line_amount_yuan": 15.48,
+          "listed_unit_price_yuan": 21.5
+        }
+      ],
+      "gross_item_total_yuan": 107.5,
+      "paid_total_yuan": 77.41,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "官方立减": 16.5,
+        "红包/消费券": 13.59
+      },
+      "transaction_status": "卖家已发货；约4天后自动确认收货",
+      "refund_status": "未见退款处理中/成功金额；列表仅有退款操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 77.41,
+      "logistics_signature_evidence": "详情显示已在菜鸟驿站签收/取件；尚未确认收货。",
+      "renovation_use": "橱柜照明候选；预算科目待核对。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055309604",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055309604",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127873192055290423",
+      "order_date": "2026-11-11",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "厨衣柜灯槽转角对接头",
+          "spec": "灯槽转角连接配件",
+          "quantity": 2,
+          "display_unit_or_line_amount_yuan": 1.96,
+          "listed_unit_price_yuan": 2.7
+        }
+      ],
+      "gross_item_total_yuan": null,
+      "paid_total_yuan": 3.91,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": null,
+      "transaction_status": "卖家已发货；约4天后自动确认收货",
+      "refund_status": "未见退款处理中/成功金额；列表仅有退款操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 3.91,
+      "logistics_signature_evidence": "列表显示已在菜鸟驿站签收/取件；尚未确认收货。",
+      "renovation_use": "橱柜灯配件候选；预算科目待核对。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055290423",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055290423",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127873192055281241",
+      "order_date": "2026-11-11",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "衣橱柜智能电源",
+          "spec": "24V 60W，蓝牙Mesh 2.0，灌胶电源",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 61.42,
+          "listed_unit_price_yuan": 85.0
+        }
+      ],
+      "gross_item_total_yuan": null,
+      "paid_total_yuan": 61.42,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": null,
+      "transaction_status": "卖家已发货；约4天后自动确认收货",
+      "refund_status": "未见退款处理中/成功金额；列表仅有退款操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 61.42,
+      "logistics_signature_evidence": "列表显示已在菜鸟驿站签收/取件；尚未确认收货。",
+      "renovation_use": "橱柜灯电源候选；预算科目待核对。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055281241",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055281241",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127873192055254413",
+      "order_date": "2026-11-11",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "LED橱柜灯定制/物流费专拍",
+          "spec": "定制尺寸；标题提示超1.5米以上物流费专拍",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 28.16,
+          "listed_unit_price_yuan": 39.0
+        }
+      ],
+      "gross_item_total_yuan": null,
+      "paid_total_yuan": 28.16,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": null,
+      "transaction_status": "卖家已发货；约4天后自动确认收货",
+      "refund_status": "未见退款处理中/成功金额；列表仅有退款操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 28.16,
+      "logistics_signature_evidence": "列表显示已在菜鸟驿站签收/取件；尚未确认收货。",
+      "renovation_use": "橱柜灯定制附加项候选；长度/科目待核。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055254413",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055254413",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127873192055245231",
+      "order_date": "2026-11-11",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "灯槽配件包",
+          "spec": "1.8米免焊杜邦线/卡扣/堵头",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 1.96,
+          "listed_unit_price_yuan": 2.7
+        }
+      ],
+      "gross_item_total_yuan": null,
+      "paid_total_yuan": 1.96,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": null,
+      "transaction_status": "卖家已发货；约4天后自动确认收货",
+      "refund_status": "未见退款处理中/成功金额；列表仅有退款操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 1.96,
+      "logistics_signature_evidence": "列表显示已在菜鸟驿站签收/取件；尚未确认收货。",
+      "renovation_use": "橱柜灯配件候选；预算科目待核对。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055245231",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127873192055245231",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127581882161144848",
+      "order_date": "2026-11-06",
+      "seller": "MWEL旗舰店",
+      "items": [
+        {
+          "name": "衣橱柜智能电源",
+          "spec": "60W-12V，Mesh 2.0智能款",
+          "quantity": 4,
+          "display_unit_or_line_amount_yuan": 63.59,
+          "listed_unit_price_yuan": 91.94
+        }
+      ],
+      "gross_item_total_yuan": 367.76,
+      "paid_total_yuan": 254.34,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "店铺优惠": 18.4,
+        "官方立减": 55.2,
+        "红包/消费券": 39.82
+      },
+      "transaction_status": "交易关闭；已发货",
+      "refund_status": "退款成功127.49元；相对原实付为部分退款",
+      "refund_amount_yuan": 127.49,
+      "net_spend_yuan": 126.85,
+      "logistics_signature_evidence": "订单详情显示已签收（顺丰）。",
+      "renovation_use": "衣橱柜智能照明电源候选；退款对应件数未在详情摘要明确，待核。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127581882161144848",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127581882161144848",
+      "gross_successful_refund_yuan": 127.49,
+      "refund_returned_to_original_payment_yuan": 127.49,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127818148173245231",
+      "order_date": "2026-10-21",
+      "seller": "远光灯饰",
+      "items": [
+        {
+          "name": "门头招牌灯/照画射灯",
+          "spec": "暖光，实心铝灯体，需接电+壁控开关",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 116.92,
+          "refund_status": "退款成功，显示退款116.92"
+        },
+        {
+          "name": "中古实木小壁灯",
+          "spec": "带拉线开关，赠三色变光灯泡",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 116.91,
+          "refund_status": "退款成功/平台支持退款，金额未单独显示"
+        },
+        {
+          "name": "磁吸小壁灯",
+          "spec": "搭配三色变光灯泡",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 133.9,
+          "refund_status": "退款成功，显示退款133.90"
+        },
+        {
+          "name": "包豪斯风格壁灯",
+          "spec": "带开关，3500K",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 158.88,
+          "refund_status": "退款成功，显示退款158.88"
+        },
+        {
+          "name": "包豪斯可调光圈射灯",
+          "spec": "不带开关，3500K",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 141.9,
+          "refund_status": "退款关闭：超时未处理；未见退款成功"
+        },
+        {
+          "name": "迷你小壁灯",
+          "spec": "砂镍色暖光灯泡，带开关",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 107.92,
+          "refund_status": "退款成功，显示退款107.92"
+        }
+      ],
+      "gross_item_total_yuan": 918.0,
+      "paid_total_yuan": 776.43,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "官方立减": 141.0,
+        "红包": 0.57
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "5笔成功，1笔142元申请关闭不计退款",
+      "refund_amount_yuan": 635.0,
+      "net_spend_yuan": 141.9,
+      "logistics_signature_evidence": "订单详情显示6个包裹均已签收。",
+      "renovation_use": "多款壁灯/射灯候选；暂留141.90元行，须核退款金额及装修用途。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127818148173245231",
+      "refund_amount_confidence": "估算：四条具体退款数额合计517.62元；另有116.91元行仅显示退款成功/平台支持退款，按整行实付计入。",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127818148173245231",
+      "gross_successful_refund_yuan": 635.0,
+      "refund_returned_to_original_payment_yuan": 634.53,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "noncash_refund_credit_yuan": 0.47,
+      "reconciliation_note": "成功退款总额635元，原支付渠道返款634.53元，0.47元为红包/优惠返还；净现金支出141.90元。batch2的141.43元总额口径已被支付拆分核验取代。",
+      "refund_suborder_ids": [
+        "414503209588202192",
+        "414503209587202192",
+        "414503209585202192",
+        "414503209584202192",
+        "414503209583202192",
+        "414503209586202192"
+      ]
+    },
+    {
+      "order_id": "5127818148173017637",
+      "order_date": "2026-10-21",
+      "seller": "星阅旗舰店",
+      "items": [
+        {
+          "name": "工业机械风咖啡厅招牌/门头壁灯",
+          "spec": "小号（接电款），暖光",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 158.88,
+          "listed_unit_price_yuan": 188.0
+        }
+      ],
+      "paid_total_yuan": 158.88,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易关闭",
+      "refund_status_observed": "订单列表显示退款成功；精确退款详情金额尚未复核",
+      "refund_amount_yuan": 159,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表未见签收证据",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127818148173017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127818148173017637",
+      "gross_successful_refund_yuan": 159,
+      "refund_returned_to_original_payment_yuan": 158.88,
+      "noncash_refund_credit_yuan": 0.12,
+      "refund_suborder_ids": [
+        "413446032572202192"
+      ],
+      "reconciliation_note": "订单摘要显示支付宝158.88、优惠0.12"
+    },
+    {
+      "order_id": "5127882805035053647",
+      "order_date": "2026-10-20",
+      "seller": "源氏木语官方旗舰店",
+      "items": [
+        {
+          "name": "实木伸缩茶几/茶台一体",
+          "spec": "橡木胡桃色；1.2–1.73米（1200–1735×560×450mm）H00J87",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 2651.99,
+          "listed_unit_price_yuan": 4545.0
+        }
+      ],
+      "gross_item_total_yuan": 4545.0,
+      "paid_total_yuan": 2651.99,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "店铺优惠": 50.0,
+        "官方立减": 1002.5,
+        "政府补贴": 468.0,
+        "红包/消费券": 372.51
+      },
+      "transaction_status": "卖家已发货；约10天后自动确认收货",
+      "refund_status": "详情页未显示退款成功/退款金额；列表仅有‘退换’操作入口",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 2651.99,
+      "logistics_signature_evidence": "已签收且送货安装完成；尚未确认收货。",
+      "renovation_use": "茶台/茶桌重点候选；是否归入本次装修预算需与Obsidian核对。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127882805035053647",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127882805035053647",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127515318273036001",
+      "order_date": "2026-10-13",
+      "seller": "黄小雨旗舰店",
+      "items": [
+        {
+          "name": "LED线形灯槽配件/15mm卡扣",
+          "spec": "每份2个",
+          "quantity": 20,
+          "display_unit_or_line_amount_yuan": 1.69,
+          "listed_unit_price_yuan": 1.7
+        }
+      ],
+      "paid_total_yuan": 33.85,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 33.85,
+      "logistics_status": "交易成功；列表未显示明确签收文字",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127515318273036001",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127515318273036001",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127805369753036001",
+      "order_date": "2026-10-07",
+      "seller": "登弗灯饰旗舰店",
+      "items": [
+        {
+          "name": "任意圆弧形灯槽折弯线型灯铝材",
+          "spec": "1210无边，侧弯内外弯",
+          "quantity": 7,
+          "display_unit_or_line_amount_yuan": 13.5,
+          "listed_unit_price_yuan": 15.0
+        }
+      ],
+      "paid_total_yuan": 94.5,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 94.5,
+      "logistics_status": "交易成功；列表未显示明确签收文字",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127805369753036001",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127805369753036001",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127804253725026819",
+      "order_date": "2026-10-07",
+      "seller": "黄小雨旗舰店",
+      "items": [
+        {
+          "name": "LED线形灯槽铝型材",
+          "spec": "12mm×10mm不带边，加厚",
+          "quantity": 42,
+          "display_unit_or_line_amount_yuan": 4.5
+        },
+        {
+          "name": "运费差价",
+          "spec": "1元差多少拍多少",
+          "quantity": 25,
+          "display_unit_or_line_amount_yuan": 1.0
+        }
+      ],
+      "paid_total_yuan": 214.0,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 214.0,
+      "logistics_status": "交易成功；列表未显示明确签收文字",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127804253725026819",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127804253725026819",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127804721648209221",
+      "order_date": "2026-10-06",
+      "seller": "亮奢旗舰店",
+      "items": [
+        {
+          "name": "圆管硬杆天际线灯",
+          "spec": "铝材硬管，200–225cm可调，无极调光配遥控器",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 647.0,
+          "listed_unit_price_yuan": 808.0
+        }
+      ],
+      "gross_item_total_yuan": 808.0,
+      "paid_total_yuan": 647.0,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "首单礼金": 50.0,
+        "店铺优惠": 81.0,
+        "红包": 30.0
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "详情页未显示退款成功金额",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 647.0,
+      "logistics_signature_evidence": "订单详情显示在家门口签收。",
+      "renovation_use": "室内照明候选；安装位置/预算科目待核。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5127804721648209221&forward_action=",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?biz_order_id=5127804721648209221&forward_action=",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127746688556163212",
+      "order_date": "2026-10-05",
+      "seller": "简爱美家灯饰旗舰店",
+      "items": [
+        {
+          "name": "设计师手捧花云石壁灯",
+          "spec": "小号不锈钢+西班牙云石",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 594.0,
+          "listed_unit_price_yuan": 660.0
+        }
+      ],
+      "paid_total_yuan": 594.0,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易关闭",
+      "refund_status_observed": "订单列表显示退款成功；精确退款详情金额尚未复核",
+      "refund_amount_yuan": 594,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表未见签收或退回物流详情",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127746688556163212",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127746688556163212",
+      "gross_successful_refund_yuan": 594,
+      "refund_returned_to_original_payment_yuan": 594,
+      "noncash_refund_credit_yuan": 0,
+      "refund_suborder_ids": [
+        "411371244219202192"
+      ],
+      "reconciliation_note": "退款详情逐笔核实，成功全额退款，净额0。"
+    },
+    {
+      "order_id": "5127746688556127202",
+      "order_date": "2026-10-05",
+      "seller": "光密码 Light Code",
+      "items": [
+        {
+          "name": "奶油风床头吊灯",
+          "spec": "中古绿，升降底盘，小爱智能调光/全光谱护眼",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 250.0,
+          "listed_unit_price_yuan": 278.0,
+          "refund_status_observed": "退款成功（列表显示支付宝250元）"
+        },
+        {
+          "name": "奶油风床头吊灯",
+          "spec": "奶油粉，升降底盘，小爱智能调光/全光谱护眼",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 250.0,
+          "listed_unit_price_yuan": 278.0,
+          "refund_status_observed": "退款成功（列表显示极速退款支付宝250元）"
+        }
+      ],
+      "paid_total_yuan": 500.0,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功（两商品行均显示退款成功）",
+      "refund_status_observed": "退款结果已显示成功；退款详情金额尚未逐项复核",
+      "refund_amount_yuan": 500,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表显示查看物流；未见明确签收文字",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556127202",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556127202",
+      "gross_successful_refund_yuan": 500,
+      "refund_returned_to_original_payment_yuan": 500,
+      "noncash_refund_credit_yuan": 0,
+      "refund_suborder_ids": [
+        "412612598463202192",
+        "411314221085202192"
+      ],
+      "reconciliation_note": "退款详情逐笔核实，成功全额退款，净额0。"
+    },
+    {
+      "order_id": "5127746688556072011",
+      "order_date": "2026-10-05",
+      "seller": "odroo艺术灯饰",
+      "items": [
+        {
+          "name": "日式侘寂风壁灯",
+          "spec": "A款焦糖棕，长24×高33cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 358.84,
+          "listed_unit_price_yuan": 408.0,
+          "refund_status_observed": "退款成功（列表显示极速退款358.84元）"
+        },
+        {
+          "name": "日式侘寂风壁灯",
+          "spec": "B款焦糖棕，长18×高40cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 358.84,
+          "listed_unit_price_yuan": 408.0,
+          "refund_status_observed": "退款成功（列表显示极速退款358.84元）"
+        }
+      ],
+      "paid_total_yuan": 717.68,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易关闭",
+      "refund_status_observed": "两商品行均显示退款成功；总退款详情金额未复核",
+      "refund_amount_yuan": 717.68,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表未见签收或退回物流详情",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556072011",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556072011",
+      "gross_successful_refund_yuan": 717.68,
+      "refund_returned_to_original_payment_yuan": 717.68,
+      "noncash_refund_credit_yuan": 0,
+      "refund_suborder_ids": [
+        "411240709808202192",
+        "411240709807202192"
+      ],
+      "reconciliation_note": "退款详情逐笔核实，成功全额退款，净额0。"
+    },
+    {
+      "order_id": "5127746688556062829",
+      "order_date": "2026-10-05",
+      "seller": "千禧艺术家居",
+      "items": [
+        {
+          "name": "天然贝壳法式中古风吊灯/黄洞石氛围灯",
+          "spec": "三色光",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 280.97,
+          "listed_unit_price_yuan": 338.0
+        }
+      ],
+      "paid_total_yuan": 280.97,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易关闭",
+      "refund_status_observed": "订单列表显示退款成功；列表另显示支付宝330.55元及优惠7.45元，未按其推算实退/净额；待看退款详情",
+      "refund_amount_yuan": 338,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表未见签收或退回物流详情",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556062829",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556062829",
+      "gross_successful_refund_yuan": 338,
+      "refund_returned_to_original_payment_yuan": 280.97,
+      "noncash_refund_credit_yuan": 57.03,
+      "refund_suborder_ids": [
+        "412198524162202192"
+      ],
+      "reconciliation_note": "原支付返还280.97，优惠49.58、红包7.45"
+    },
+    {
+      "order_id": "5127746688556053647",
+      "order_date": "2026-10-05",
+      "seller": "千禧艺术家居",
+      "items": [
+        {
+          "name": "黄洞石融蜡香薰融烛壁灯",
+          "spec": "暖光，不含香薰",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 379.45,
+          "listed_unit_price_yuan": 388.0
+        }
+      ],
+      "paid_total_yuan": 379.45,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 379.45,
+      "logistics_status": "交易成功；列表显示查看物流，未显示签收原文",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556053647",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556053647",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127746688556017637",
+      "order_date": "2026-10-05",
+      "seller": "Fa Lyse 即序照明",
+      "items": [
+        {
+          "name": "西班牙Cole BC1可调壁灯",
+          "spec": "短杆-羊皮纸灯罩-接线款",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 430.0,
+          "listed_unit_price_yuan": 500.0,
+          "refund_status_observed": "退款成功（列表显示极速退款430元）"
+        },
+        {
+          "name": "西班牙Cole BC1可调壁灯",
+          "spec": "短杆-褶皱布灯罩-接线款",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 430.0,
+          "listed_unit_price_yuan": 500.0,
+          "refund_status_observed": "退款成功（列表显示极速退款430元）"
+        }
+      ],
+      "paid_total_yuan": 860.0,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易关闭",
+      "refund_status_observed": "两商品行均显示退款成功；总退款详情金额未复核",
+      "refund_amount_yuan": 860,
+      "net_spend_yuan": 0,
+      "logistics_status": "列表未见签收或退回物流详情",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127746688556017637",
+      "gross_successful_refund_yuan": 860,
+      "refund_returned_to_original_payment_yuan": 860,
+      "noncash_refund_credit_yuan": 0,
+      "refund_suborder_ids": [
+        "411279482588202192",
+        "411259395842202192"
+      ],
+      "reconciliation_note": "退款详情逐笔核实，成功全额退款，净额0。"
+    },
+    {
+      "order_id": "5127425498251017637",
+      "order_date": "2026-09-14",
+      "seller": "登弗灯饰旗舰店",
+      "items": [
+        {
+          "name": "圆弧形灯槽折弯线型灯铝材",
+          "spec": "1210无边-侧弯内外弯",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 12.5,
+          "listed_unit_price_yuan": 15.0
+        }
+      ],
+      "paid_total_yuan": 12.5,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 12.5,
+      "logistics_status": "交易成功；列表未显示明确签收文字",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127425498251017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127425498251017637",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127712885077118020",
+      "order_date": "2026-08-28",
+      "seller": "省心智能家居节能灯饰甄选店",
+      "items": [
+        {
+          "name": "米家/超级小爱智能MESH2.0魔豆灯泡",
+          "spec": "E27，调光，无极调光，全光谱护眼",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 42.44,
+          "listed_unit_price_yuan": 68.0
+        }
+      ],
+      "paid_total_yuan": 42.44,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 42.44,
+      "logistics_status": "交易成功；列表显示查看物流，未显示签收原文",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077118020",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077118020",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127712885077108838",
+      "order_date": "2026-08-28",
+      "seller": "柏士灯饰",
+      "items": [
+        {
+          "name": "不锈钢灯座",
+          "spec": "E27螺口，5cm，陶瓷灯芯",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 17.85
+        }
+      ],
+      "paid_total_yuan": 17.85,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 17.85,
+      "logistics_status": "交易成功；列表显示查看物流，未显示签收原文",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077108838",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077108838",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127712885077026819",
+      "order_date": "2026-08-28",
+      "seller": "盈亮LED照明",
+      "items": [
+        {
+          "name": "球形灯罩",
+          "spec": "E27月球款12cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 21.8
+        },
+        {
+          "name": "奶白球形灯罩",
+          "spec": "12cm/E27",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 20.2
+        },
+        {
+          "name": "奶白球形灯罩",
+          "spec": "15cm/E27",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 29
+        },
+        {
+          "name": "球形灯罩",
+          "spec": "E27月球款15cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 32.3
+        }
+      ],
+      "paid_total_yuan": 103.3,
+      "shipping_yuan": 0,
+      "transaction_status": "交易关闭",
+      "refund_amount_yuan": 103.3,
+      "gross_successful_refund_yuan": 103.3,
+      "refund_returned_to_original_payment_yuan": null,
+      "noncash_refund_credit_yuan": null,
+      "net_spend_yuan": 0,
+      "refund_status_reconciled": "退款子单核实成功",
+      "logistics_status_reconciled": "四笔退款成功；订单详情未见物流签收；1笔支付渠道拆分未单列。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077026819",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127712885077026819",
+      "refund_suborder_ids": [
+        "405127191993202192",
+        "405127191992202192",
+        "405127191991202192",
+        "405102098752202192"
+      ],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "5127391550084108838",
+      "order_date": "2026-08-28",
+      "seller": "唐朝led灯饰配件店",
+      "items": [
+        {
+          "name": "奶白磨砂圆球形灯罩",
+          "spec": "奶白单口直径12cm/口径5.5cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 17.6
+        },
+        {
+          "name": "3D浮雕月球灯罩",
+          "spec": "开口4.5cm/直径12cm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 21.1
+        }
+      ],
+      "paid_total_yuan": 38.7,
+      "shipping_yuan": 0,
+      "transaction_status": "交易关闭",
+      "refund_amount_yuan": 38.7,
+      "gross_successful_refund_yuan": 38.7,
+      "refund_returned_to_original_payment_yuan": 38.7,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 0,
+      "refund_status_reconciled": "退款子单核实成功",
+      "logistics_status_reconciled": "两笔退款成功；已在菜鸟驿站取件签收，退货后留存未知。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127391550084108838",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127391550084108838",
+      "refund_suborder_ids": [
+        "405481610659202192",
+        "405481610658202192"
+      ],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "5127368222297026819",
+      "order_date": "2026-08-16",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "智能24V三色LED柔性灯片（奢石发光背板/岛台透光板光源）",
+          "spec": "24V 576珠，三色28W+28W，480×240mm",
+          "quantity": 12,
+          "display_unit_or_line_amount_yuan": 86.58,
+          "listed_unit_price_yuan": 110.0
+        },
+        {
+          "name": "400W打孔灌胶散热电源",
+          "spec": "新国标3C认证，Mesh2.0，已接入米家",
+          "quantity": 2,
+          "display_unit_or_line_amount_yuan": 142.54,
+          "listed_unit_price_yuan": 180.0
+        }
+      ],
+      "gross_item_total_yuan": 1680.0,
+      "paid_total_yuan": 1224.0,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "官方立减": 212.0,
+        "红包/消费券": 60.0,
+        "回头客立减合集": 84.0,
+        "支付优惠": 100.0
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "提示可能退2张，但未在淘宝退款/售后记录中找到子单；退款金额、数量及净额未证实",
+      "refund_amount_yuan": null,
+      "net_spend_yuan": null,
+      "logistics_signature_evidence": "详情显示已在菜鸟驿站签收/取件；交易成功。",
+      "renovation_use": "标题明确为奢石背板/岛台透光光源，相关性高；归属预算科目仍待核对。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127368222297026819",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5127368222297026819",
+      "gross_successful_refund_yuan": null,
+      "refund_returned_to_original_payment_yuan": null,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "possible_returned_quantity": 2,
+      "verified_returned_quantity": null,
+      "reconciliation_note": "订单详情显示灯片12张、电源2个、实付1224元、交易成功且已签收。退款管理全部类型、2026-08-01至11-18共5页无此单记录；不采用笔记1150.88元推算。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5127368402221017637",
+      "order_date": "2026-08-15",
+      "seller": "红龙灯饰电子科技",
+      "items": [
+        {
+          "name": "LED灯带延长线",
+          "spec": "10m/1平方3芯线/17AWG",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 33
+        }
+      ],
+      "paid_total_yuan": 33,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 33,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "已在菜鸟驿站取件签收。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127368402221017637",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5127368402221017637",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "5126269430001017637",
+      "order_date": "2026-07-28",
+      "seller": "光柠照明旗舰店",
+      "items": [
+        {
+          "name": "明装45度斜发光橱柜灯/灯带",
+          "spec": "1米，24V COB 608珠/米，可裁剪，2700K–6500K",
+          "quantity": 2,
+          "display_unit_or_line_amount_yuan": 9.79,
+          "listed_unit_price_yuan": 11.0
+        },
+        {
+          "name": "智能免焊接橱柜灯带电源",
+          "spec": "24V 40W，接入米家，可带4米内",
+          "quantity": 4,
+          "display_unit_or_line_amount_yuan": 56.67,
+          "listed_unit_price_yuan": 58.0
+        },
+        {
+          "name": "正发光免焊接橱柜灯带",
+          "spec": "1米，24V，无极调光",
+          "quantity": 6,
+          "display_unit_or_line_amount_yuan": 18.81,
+          "listed_unit_price_yuan": 19.0
+        },
+        {
+          "name": "橱柜灯定制产品",
+          "spec": "列表提示需先咨询沟通",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 8.9,
+          "listed_unit_price_yuan": 10.0
+        }
+      ],
+      "gross_item_total_yuan": 378.0,
+      "paid_total_yuan": 368.02,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "首单礼金": 3.0,
+        "店铺优惠": 3.2,
+        "淘金币抵扣": 3.78
+      },
+      "transaction_status": "交易成功",
+      "refund_status": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 368.02,
+      "logistics_signature_evidence": "详情页显示交易成功；未见明确签收文字。",
+      "renovation_use": "橱柜照明候选；用途/预算科目待与装修笔记核对。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5126269430001017637",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5126269430001017637",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5125061415296017637",
+      "order_date": "2026-07-21",
+      "seller": "聚有光智能照明",
+      "items": [
+        {
+          "name": "智能一体电源/灯带24V变压器控制器",
+          "spec": "蓝牙Mesh 2.0，60W，氮化镓",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 45.6,
+          "listed_unit_price_yuan": 60.0
+        }
+      ],
+      "paid_total_yuan": 45.6,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 45.6,
+      "logistics_status": "交易成功；列表显示查看物流，未显示签收原文",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5125061415296017637",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5125061415296017637",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5120876377812062829",
+      "order_date": "2026-06-18",
+      "seller": "费洛可家具",
+      "items": [
+        {
+          "name": "实木宋式飘窗榻榻米茶桌",
+          "spec": "1.8米大叶松茶桌+矮沙发椅",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 1454.07,
+          "listed_unit_price_yuan": 2146.0
+        }
+      ],
+      "gross_item_total_yuan": 2146.0,
+      "paid_total_yuan": 1454.07,
+      "shipping_yuan": 0.0,
+      "discounts_yuan": {
+        "官方立减": 322.0,
+        "店铺优惠": 107.3,
+        "红包/消费券": 262.63
+      },
+      "transaction_status": "交易关闭",
+      "refund_status": "全额退款成功（详情显示支付宝退款1454.07元）；不算实际成交",
+      "refund_amount_yuan": 1454.07,
+      "net_spend_yuan": 0.0,
+      "logistics_signature_evidence": "未见发货或签收证据。",
+      "renovation_use": "茶桌重点候选；全额退款，实际支出为0。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5120876377812062829",
+      "source_batch": "batch1",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=5120876377812062829",
+      "gross_successful_refund_yuan": 1454.07,
+      "refund_returned_to_original_payment_yuan": 1454.07,
+      "physical_retention_status": "不推断；仅记录物流状态。",
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5120231511193036001",
+      "order_date": "2026-06-17",
+      "seller": "yeelight官方旗舰店",
+      "items": [
+        {
+          "name": "Yeelight灵犀4.0智能LED吸顶灯",
+          "spec": "C500，60W，Ra99高显指，适用10–15㎡，接入米家",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 251.23,
+          "listed_unit_price_yuan": 375.0
+        }
+      ],
+      "paid_total_yuan": 251.23,
+      "shipping_yuan": 0.0,
+      "discount_breakdown_yuan": null,
+      "transaction_status": "交易成功",
+      "refund_status_observed": "未见退款成功记录",
+      "refund_amount_yuan": 0,
+      "net_spend_yuan": 251.23,
+      "logistics_status": "交易成功；列表显示查看物流，未显示签收原文",
+      "purpose_classification": "未判断；不推测装修用途",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120231511193036001",
+      "list_source_url": "https://buyertrade.taobao.com/trade/itemlist/list_bought_items.htm",
+      "source_batch": "batch2",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120231511193036001",
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "refund_suborder_ids": []
+    },
+    {
+      "order_id": "5120379576084236049",
+      "order_date": "2026-06-16",
+      "seller": "浅居心力专卖店",
+      "items": [
+        {
+          "name": "厨房电动吊柜升降拉篮",
+          "spec": "450柜体；带灯光/声控/触按；净高≥600mm",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 822.15
+        }
+      ],
+      "paid_total_yuan": 821.85,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 821.85,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。用途未归类。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120379576084236049",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5120379576084236049",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "5110812938072017637",
+      "order_date": "2026-04-22",
+      "seller": "世心旗舰店",
+      "items": [
+        {
+          "name": "灯带安装压轮工具",
+          "spec": "两用款",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 15.29
+        }
+      ],
+      "paid_total_yuan": 15.29,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 15.29,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5110812938072017637",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=5110812938072017637",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "4502304756087053647",
+      "order_date": "2026-04-19",
+      "seller": "红龙灯饰电子科技",
+      "items": [
+        {
+          "name": "LED灯带延长线",
+          "spec": "5m/0.5平方三芯线/20AWG",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 11.8
+        }
+      ],
+      "paid_total_yuan": 11.8,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 11.8,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=4502304756087053647",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=4502304756087053647",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "4502304756087017637",
+      "order_date": "2026-04-19",
+      "seller": "黄小雨旗舰店",
+      "items": [
+        {
+          "name": "LED线形灯槽铝材",
+          "spec": "12×10mm带边",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 3.84
+        },
+        {
+          "name": "LED线形灯槽铝材",
+          "spec": "10×10mm带边",
+          "quantity": 1,
+          "display_unit_or_line_amount_yuan": 3.05
+        }
+      ],
+      "paid_total_yuan": 6.89,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 6.89,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?BizOrderId=4502304756087017637",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?BizOrderId=4502304756087017637",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "4502263716122036001",
+      "order_date": "2026-04-12",
+      "seller": "黄小雨旗舰店",
+      "items": [
+        {
+          "name": "LED线形灯槽铝材",
+          "spec": "15×9mm带边",
+          "quantity": 4,
+          "display_unit_or_line_amount_yuan": 3.55
+        }
+      ],
+      "paid_total_yuan": 14.2,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 14.2,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。",
+      "detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=4502263716122036001",
+      "order_detail_url": "https://trade.tmall.com/detail/orderDetail.htm?bizOrderId=4502263716122036001",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    },
+    {
+      "order_id": "4502188839056026819",
+      "order_date": "2026-03-20",
+      "seller": "玖零灯饰工具商行",
+      "items": [
+        {
+          "name": "试灯夹",
+          "spec": "B款普通四位",
+          "quantity": 2,
+          "display_unit_or_line_amount_yuan": 9.9
+        }
+      ],
+      "paid_total_yuan": 19.8,
+      "shipping_yuan": 0,
+      "transaction_status": "交易成功",
+      "refund_amount_yuan": 0,
+      "gross_successful_refund_yuan": 0,
+      "refund_returned_to_original_payment_yuan": 0,
+      "noncash_refund_credit_yuan": 0,
+      "net_spend_yuan": 19.8,
+      "refund_status_reconciled": "未见退款成功记录",
+      "logistics_status_reconciled": "交易成功；未见明确签收。",
+      "detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=4502188839056026819",
+      "order_detail_url": "https://trade.taobao.com/trade/detail/trade_order_detail.htm?biz_order_id=4502188839056026819",
+      "refund_suborder_ids": [],
+      "physical_retention_status": "不推断；签收证据不等于当前仍持有。",
+      "source_batch": "batch2_remaining_candidates"
+    }
+  ],
+  "refund_suborders": [
+    {
+      "refund_id": "414503209588202192",
+      "item": "中古实木小壁灯（带拉线开关、配送三色变光灯泡）",
+      "status": "退款成功",
+      "success_time": "2026-11-01 12:32:13",
+      "breakdown_visible_yuan": {
+        "银行卡退款": 116.91,
+        "红包退回": 0.09
+      },
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209588202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": 117.0,
+      "refund_returned_to_original_payment_yuan": 116.91,
+      "noncash_return_yuan": 0.09,
+      "counted_as_successful_refund": true
+    },
+    {
+      "refund_id": "414503209587202192",
+      "item": "包豪斯风格壁灯（带开关，3500K）",
+      "status": "退款成功",
+      "success_time": "2026-11-01 21:49:46",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209587202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": 159.0,
+      "refund_returned_to_original_payment_yuan": 158.88,
+      "noncash_return_yuan": 0.12,
+      "counted_as_successful_refund": true
+    },
+    {
+      "refund_id": "414503209585202192",
+      "item": "磁吸小壁灯（搭配三色变光灯泡）",
+      "status": "退款成功",
+      "success_time": "2026-11-01 21:49:36",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209585202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": 134.0,
+      "refund_returned_to_original_payment_yuan": 133.9,
+      "noncash_return_yuan": 0.1,
+      "counted_as_successful_refund": true
+    },
+    {
+      "refund_id": "414503209584202192",
+      "item": "门头招牌/照画射灯（暖光，实心铝灯体）",
+      "status": "退款成功",
+      "success_time": "2026-11-01 21:49:13",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209584202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": 117.0,
+      "refund_returned_to_original_payment_yuan": 116.92,
+      "noncash_return_yuan": 0.08,
+      "counted_as_successful_refund": true
+    },
+    {
+      "refund_id": "414503209583202192",
+      "item": "迷你小壁灯（砂镍色暖光，带开关）",
+      "status": "退款成功",
+      "success_time": "2026-11-01 21:48:43",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209583202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": 108.0,
+      "refund_returned_to_original_payment_yuan": 107.92,
+      "noncash_return_yuan": 0.08,
+      "counted_as_successful_refund": true
+    },
+    {
+      "refund_id": "414503209586202192",
+      "item": "包豪斯可调光圈射灯（不带开关，3500K）",
+      "status": "退款关闭；详情说明因买家超时未处理，本次售后申请撤销/关闭",
+      "refund_requested_yuan": 142,
+      "actual_refund_amount_yuan": null,
+      "success_time": null,
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=414503209586202192&type=3",
+      "order_id": "5127818148173245231",
+      "detail_page_opened": true,
+      "service_type": "退货退款",
+      "gross_refund_total_yuan": null,
+      "refund_returned_to_original_payment_yuan": 0,
+      "counted_as_successful_refund": false
+    },
+    {
+      "refund_id": "413446032572202192",
+      "order_id": "5127818148173017637",
+      "item": "工业机械风门头壁灯",
+      "spec": "小号接电款/暖光",
+      "service_type": "仅退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 159,
+      "refund_returned_to_original_payment_yuan": 158.88,
+      "noncash_return_yuan": 0.12,
+      "success_time": "2026-10-23 14:24:56",
+      "source_url": "https://refund2.tmall.com/dispute/detail.htm?disputeId=413446032572202192&type=1",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411371244219202192",
+      "order_id": "5127746688556163212",
+      "item": "手捧花云石壁灯",
+      "spec": "小号不锈钢+西班牙云石",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 594,
+      "refund_returned_to_original_payment_yuan": 594,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-14 13:43:28",
+      "source_url": "https://refund2.tmall.com/dispute/detail.htm?disputeId=411371244219202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "412612598463202192",
+      "order_id": "5127746688556127202",
+      "item": "奶油风床头吊灯",
+      "spec": "中古绿/升降底盘/智能调光",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 250,
+      "refund_returned_to_original_payment_yuan": 250,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-24 14:18:13",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=412612598463202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411314221085202192",
+      "order_id": "5127746688556127202",
+      "item": "奶油风床头吊灯",
+      "spec": "奶油粉/升降底盘/智能调光",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 250,
+      "refund_returned_to_original_payment_yuan": 250,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-15 14:39:42",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=411314221085202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411240709808202192",
+      "order_id": "5127746688556072011",
+      "item": "日式侘寂风壁灯",
+      "spec": "A款焦糖棕/24×33cm",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 358.84,
+      "refund_returned_to_original_payment_yuan": 358.84,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-16 09:47:37",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=411240709808202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411240709807202192",
+      "order_id": "5127746688556072011",
+      "item": "日式侘寂风壁灯",
+      "spec": "B款焦糖棕/18×40cm",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 358.84,
+      "refund_returned_to_original_payment_yuan": 358.84,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-16 09:47:48",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=411240709807202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "412198524162202192",
+      "order_id": "5127746688556062829",
+      "item": "贝壳/黄洞石吊灯",
+      "spec": "三色光",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 338,
+      "refund_returned_to_original_payment_yuan": 280.97,
+      "noncash_return_yuan": 57.03,
+      "success_time": "2026-10-20 17:06:28",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=412198524162202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411279482588202192",
+      "order_id": "5127746688556017637",
+      "item": "Cole BC1可调壁灯",
+      "spec": "短杆/羊皮纸灯罩",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 430,
+      "refund_returned_to_original_payment_yuan": 430,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-14 16:50:25",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=411279482588202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "411259395842202192",
+      "order_id": "5127746688556017637",
+      "item": "Cole BC1可调壁灯",
+      "spec": "短杆/褶皱布灯罩",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 430,
+      "refund_returned_to_original_payment_yuan": 430,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-10-14 16:50:14",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=411259395842202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405481610659202192",
+      "order_id": "5127391550084108838",
+      "item": "奶白磨砂球形灯罩",
+      "spec": "12cm/5.5cm口径",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 17.6,
+      "refund_returned_to_original_payment_yuan": 17.6,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-09-02 13:24:26",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405481610659202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405481610658202192",
+      "order_id": "5127391550084108838",
+      "item": "3D浮雕月球灯罩",
+      "spec": "12cm/4.5cm开口",
+      "service_type": "退货退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 21.1,
+      "refund_returned_to_original_payment_yuan": 21.1,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-09-02 13:24:47",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405481610658202192&type=3",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405127191993202192",
+      "order_id": "5127712885077026819",
+      "item": "E27月球灯罩",
+      "spec": "12cm",
+      "service_type": "仅退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 21.8,
+      "refund_returned_to_original_payment_yuan": 21.8,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-08-28 11:07:54",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405127191993202192&type=1",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405127191992202192",
+      "order_id": "5127712885077026819",
+      "item": "奶白球形灯罩",
+      "spec": "15cm/E27",
+      "service_type": "仅退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 29,
+      "refund_returned_to_original_payment_yuan": 29,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-08-28 11:08:05",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405127191992202192&type=1",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405127191991202192",
+      "order_id": "5127712885077026819",
+      "item": "E27月球灯罩",
+      "spec": "15cm",
+      "service_type": "仅退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 32.3,
+      "refund_returned_to_original_payment_yuan": null,
+      "noncash_return_yuan": null,
+      "success_time": "2026-08-28 11:08:26",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405127191991202192&type=1",
+      "detail_page_opened": true
+    },
+    {
+      "refund_id": "405102098752202192",
+      "order_id": "5127712885077026819",
+      "item": "奶白球形灯罩",
+      "spec": "12cm/E27",
+      "service_type": "仅退款",
+      "status": "退款成功",
+      "gross_refund_total_yuan": 20.2,
+      "refund_returned_to_original_payment_yuan": 20.2,
+      "noncash_return_yuan": 0,
+      "success_time": "2026-08-28 11:02:38",
+      "source_url": "https://refund2.taobao.com/dispute/detail.htm?disputeId=405102098752202192&type=1",
+      "detail_page_opened": true
+    }
+  ],
+  "verification_counts": {
+    "unique_orders": 36,
+    "batch1_orders": 12,
+    "batch2_first_addition_orders": 15,
+    "remaining_candidates_reviewed": 9,
+    "remaining_candidates_unread": 0,
+    "refund_suborders_unique": 21,
+    "refund_suborders_successful": 20,
+    "refund_suborders_closed_not_counted": 1,
+    "order_ids_with_unknown_net": 1,
+    "cash_split_not_explicitly_visible": 1
+  },
+  "remaining_gaps": [
+    {
+      "order_id": "5127368222297026819",
+      "refund_status": "possible 2 sheets returned, not verified",
+      "refund_amount_yuan": null,
+      "net_spend_yuan": null,
+      "evidence": "Order detail shows 12 light sheets, 2 power supplies, paid 1224, transaction success and signed. Refund management searched all types from 2026-08-01 through 2026-11-18 (5 pages), no matching order/refund suborder found. Do not use 1150.88 estimate."
+    },
+    {
+      "refund_id": "405127191991202192",
+      "note": "Refund success and gross amount32.30 verified; original-payment split not separately shown."
+    },
+    {
+      "scope": "Other earlier/history matches outside the 9 listed candidates were not reopened this round; physical retention remains separate from financial net."
+    }
+  ]
+}
