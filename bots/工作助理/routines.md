@@ -1,22 +1,16 @@
 # 工作助理 定时任务
 
-> 以下为 2026-12-01 导出原文。本次未重新索取；本地 automations 为空。
+来源：2026-12-14 只读导出（工作助理-2026-12-14.md）。webhook 地址、webhook key、Authorization 不写。
 
-# 工作助理 定时任务
+## 定时任务（1 条）
 
-来源：该 Bot 用 UpdateRoutine get 只读导出，2026-12-01 Asia/Shanghai。未改例行。
+- 名称：每日工作回顾询问
+- 是否启用：是（enabled）
+- 触发：每天 17:30，Asia/Shanghai；cron：CRON_TZ=Asia/Shanghai 30 17 * * *
+- timing：exact
+- 投递：本聊天（用户与工作助理的对话）
 
-## 每日工作回顾询问
-
-- id: `automation-1796108652085`
-- 名称: 每日工作回顾询问
-- 是否启用: enabled
-- schedule / cron: `CRON_TZ=Asia/Shanghai 30 17 * * *`
-- timing: exact
-- 投递: 本聊天（用户与工作助理的对话）
-- 下次运行（get 时工具所示）: Every day at 5:30 PM；此前创建/更新结果写 next run 12/1/2026, 5:30:00 PM GMT+8。本日 17:32 左右已按工作日触发过一次询问。
-
-### 完整提示词
+完整提示词：
 
 ```text
 每天下午 17:30（Asia/Shanghai）触发一次，但只在中国的工作日，才在本聊天里用一两句简短的话询问用户今天工作做了什么。目的是把工作日实际做过的工作记下来，供以后做月度、季度、年度总结。

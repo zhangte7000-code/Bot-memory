@@ -1,22 +1,19 @@
 # 简报管家 定时任务
 
-> 以下为 2026-12-01 导出原文。本次未重新索取；本地 automations 为空。
+来源：2026-12-14 只读导出（简报管家-2026-12-14.md）。webhook 地址、webhook key、Authorization 不写。
 
-# 简报管家 定时任务
+## 定时任务（2 条，均启用）
 
-来源：该 Bot 用 UpdateRoutine get 只读导出，2026-12-01 Asia/Shanghai。未改例行。
+### 1. 每日晨间简报
 
-## 每日晨间简报
+- id: automation-1796067310935
+- 启用：是
+- cron: CRON_TZ=Asia/Shanghai 0 8 * * *
+- timing: flexible，提前/延后各 15 分钟；服务器实际起点 CRON_TZ=Asia/Shanghai 49 7 * * *
+- 投递：与用户的这条 Grok Bot 聊天
+- 最近一次运行：2026-12-13 07:58，成功
 
-- id: `automation-1796067310935`
-- 是否启用: enabled
-- schedule / cron: `CRON_TZ=Asia/Shanghai 0 8 * * *`
-- timing: flexible，earlyMinutes 15，lateMinutes 15
-- 触发描述: Every day around 8:00 AM Asia/Shanghai (may run up to 15 min early or 15 min late)
-- firesAt（工具所示）: `CRON_TZ=Asia/Shanghai 49 7 * * *`
-- 投递: 用户与简报管家的这条 Grok Bot 聊天（app_chat）
-
-### 完整提示词
+完整提示词：
 
 ```text
 汇总今天的个人生活简报，保持简短，并发到你与用户的这条 Grok Bot 聊天，不要发到家庭飞书。
@@ -30,3 +27,32 @@
 
 把简报发到你与用户的这条 Grok Bot 聊天。即使资讯部分因没有可核实来源而省略，也仍要发送待办；若当天没有新资讯或没有非天气的当地信息，正常发送待办即可，不要省略整份简报。
 ```
+
+### 2. VPS 补货盯检
+
+- id: vps
+- 启用：是
+- cron: CRON_TZ=Asia/Shanghai 0 9,21 * * *
+- timing: flexible，提前/延后各 15 分钟；服务器实际起点 CRON_TZ=Asia/Shanghai 12 9,21 * * *
+- 投递：与用户的这条 Grok Bot 聊天
+- 最近一次运行：2026-12-13 21:14，成功
+
+完整提示词：
+
+```text
+检查用户想要的这几款洛杉矶 VPS 有没有补货。只查库存，绝不下单、加购物车、付款，也不改任何账号设置或密码。用电脑上已经登录的浏览器打开这些页面查看：
+
+1. DMIT：https://www.dmit.io/cart.php?region=los-angeles&network=premium&generation=as3，只看 LAX.AS3.Pro.TINY（Premium / AS3 / Los Angeles，$11.90 USD/月）。12 月 2 日时显示缺货。
+2. VMRACK：https://www.vmrack.net/zh-CN/vps，区域洛杉矶，带宽选「三网精品」（CN2/9929/CMIN2 - Return Routes，不是混合回程，也不是三网优化），1 vCPU、1GB 内存、系统盘 20GB。分别看 LAX-DC1 和 LAX-DC2 两个规格。12 月 2 日时两者都显示已售罄，$11.50。
+3. VMISS：https://app.vmiss.com/store/us-los-angeles-tri，只看 US.LA.TRI.Basic（$8.00 CAD/月）。12 月 2 日时显示 0 Available，Order Now 不可点。
+
+不要扩大到同页其他套餐或线路。
+
+任何一款有货（例如不再显示缺货/已售罄，可用数大于 0，或下单按钮可点）时，立刻通知用户：写清是哪家哪款、页面显示的库存状态和价格，附上该页面链接，并说明我没有下单，要买需他明确确认。
+
+如果某个站点登录已失效、需要验证码或密码、或被验证挑战卡住，不要尝试绕过，也不要改密码或关闭验证；告诉用户是哪家需要重新登录，请他在这条聊天回复以便协助登录。
+
+结果发到你与用户的这条 Grok Bot 聊天。如果全部仍无货且登录正常，什么都不发。
+```
+
+补充（不在记忆正文里，仅供对照）：2026-12-02 用户说后台页面监听「先放一边」，补货检查仍维持每天 9:00 和 21:00。

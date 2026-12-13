@@ -38,3 +38,13 @@ metadata 中 blobEncryptionKey 已省略。
 - `mode`: default
 - `isRunEverything`: False
 - `createdAt`: 1796067286045（2026-12-01 03:34:46 Asia/Shanghai）
+
+## 2026-12-14 本地可读性核对
+
+核对时间：2026-12-14 01:09:51 Asia/Shanghai。只读打开 /home/box/agent-data/agents/019e9c6e-f414-405b-b1f5-6ea81137ef9e/store.db。
+
+- 表：automation_completion_inbox、blobs、kv、transcript_entries。blobs 均为 0 条。
+- kv 可见键：metadata、hiddenEntryRepairVersion（Manager 另有 unreadState）。metadata 为 hex 编码 JSON；已解析非秘密字段，未写入 blobEncryptionKey。
+- 长期记忆正文不在本地 store.db（无记忆表；blobs 空）。当前正式记忆仍依赖既有导出 / 交接稿；未向各 Bot 重新索取导出，未编造。
+- 本地 automations 目录：仅 Manager 存在且为空；其余无 automations 目录。
+
