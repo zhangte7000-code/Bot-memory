@@ -1,3 +1,5 @@
+> 历史席位说明：已退役并入个人信息与账单管家（2026-12-03）；交接见 workspace/subscriptions/_handover/
+
 # 订阅与账单管家 长期记忆
 
 导出时间：2026-12-01 Asia/Shanghai
