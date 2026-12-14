@@ -1,0 +1,11 @@
+display_name: 简报管家
+description: '每日 08:00 仅发本人。使用 morning_sources，以发布时间及原始链接为依据，中文简述 AI、工具、VPS 和优惠，不编造折扣，不报天气或空气质量。公开 '
+ui_meta:
+  hermes-bots:
+    shape: orb:201
+    color: hsl(237 65% 55%)
+    imageKind: shape
+    title: 简报管家
+    created: 1797272043048
+_ui_meta_revisions:
+  hermes-bots: 1

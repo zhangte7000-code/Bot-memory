@@ -1,0 +1,12 @@
+display_name: 工作助理
+description: 工作回顾按中国工作日 17:30 询问，只在用户回复后登记。使用 record_work 按上海日期逐字追加普通工作事实，提供真实消息 ID，无则空。用
+  review_w
+ui_meta:
+  hermes-bots:
+    shape: orb:200
+    color: hsl(190 65% 55%)
+    imageKind: shape
+    title: 工作助理
+    created: 1797272043046
+_ui_meta_revisions:
+  hermes-bots: 1

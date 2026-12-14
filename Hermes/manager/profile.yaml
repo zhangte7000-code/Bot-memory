@@ -1,0 +1,11 @@
+display_name: Manager · 总管
+description: 默认入口。使用 message_agent，路径加三行以内摘要。本人说已做什么交 work，未来待办交 todo。不要代问工作回顾。家庭商品与订阅扣款分开。专员的收件回执
+ui_meta:
+  hermes-bots:
+    shape: orb:202
+    color: hsl(284 65% 55%)
+    imageKind: shape
+    title: Manager · 总管
+    created: 1797272043050
+_ui_meta_revisions:
+  hermes-bots: 1

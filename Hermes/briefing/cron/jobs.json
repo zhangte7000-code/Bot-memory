@@ -1,0 +1,12 @@
+[
+  {
+    "name": "每日晨间简报",
+    "schedule_display": "0 8 * * *",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "deliver": "bot-chat",
+    "catch_up": true,
+    "script": "briefing_gate.py",
+    "no_agent": true
+  }
+]

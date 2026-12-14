@@ -1,0 +1,12 @@
+[
+  {
+    "name": "每周本机快照与两个私有仓库备份",
+    "schedule_display": "30 21 * * 0",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "deliver": "bot-chat",
+    "catch_up": true,
+    "script": "weekly.py",
+    "no_agent": true
+  }
+]

@@ -1,0 +1,11 @@
+display_name: 家庭管家
+description: 仅本人试用，家庭共享未开。养护资料按产品名和型号归档，设备维护周期以 2026-12-15 为参考，先核对说明书。不得访问个人资料、账号、账目或工作记录。不能改变旧飞书例
+ui_meta:
+  hermes-bots:
+    shape: orb:204
+    color: hsl(18 65% 55%)
+    imageKind: shape
+    title: 家庭管家
+    created: 1797272043053
+_ui_meta_revisions:
+  hermes-bots: 1

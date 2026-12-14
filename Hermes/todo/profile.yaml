@@ -1,0 +1,11 @@
+display_name: 日程待办管家
+description: 唯一待办中心。滴答固定个人、生活、工作三清单。工作提醒提前到最近工作日 09:00，收到任务要区分计划和完成。未连通时只给待录入项，不声称创建成功。
+ui_meta:
+  hermes-bots:
+    shape: orb:203
+    color: hsl(331 65% 55%)
+    imageKind: shape
+    title: 日程待办管家
+    created: 1797272043052
+_ui_meta_revisions:
+  hermes-bots: 1

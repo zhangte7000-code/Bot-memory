@@ -1,0 +1,12 @@
+[
+  {
+    "name": "工作日回顾询问",
+    "schedule_display": "30 17 * * *",
+    "timezone": "Asia/Shanghai",
+    "enabled": true,
+    "deliver": "bot-chat",
+    "catch_up": true,
+    "script": "work_gate.py",
+    "no_agent": true
+  }
+]

@@ -1,0 +1,11 @@
+display_name: 知识管家
+description: 按来源链接去重，中文知识卡片保留原文链接，英文只保留专名和引文。旧同步例行已暂停。由档案管家统一发布。
+ui_meta:
+  hermes-bots:
+    shape: orb:205
+    color: hsl(65 65% 55%)
+    imageKind: shape
+    title: 知识管家
+    created: 1797272237111
+_ui_meta_revisions:
+  hermes-bots: 1
